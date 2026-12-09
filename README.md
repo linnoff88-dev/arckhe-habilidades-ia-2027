@@ -8,7 +8,7 @@ Português · [English](README.en.md) · [Español](README.es.md)
 
 Escolha uma tarefa que dá retrabalho, descubra qual habilidade precisa treinar e ensaie um processo que outras pessoas conseguem conferir. O guia traz dez práticas, três situações simuladas e uma calculadora que inclui o tempo de revisão. Markdown e CSV do kit usam exemplos fictícios em português.
 
-🎬 Vídeo: em produção.
+🎬 [Vídeo](https://inematds.github.io/habilidades-ia-2027/guia/#video)
 
 ## O processo, do início ao fim
 

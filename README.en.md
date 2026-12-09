@@ -8,7 +8,7 @@
 
 Choose a task that often needs rework, identify the skill you need to practice, and try out a process others can verify. The guide includes ten exercises, three simulated scenarios, and a calculator that accounts for review time. The kit’s Markdown and CSV files use fictional examples in Portuguese.
 
-🎬 Video in production.
+🎬 [Video](https://inematds.github.io/habilidades-ia-2027/guia/en/#video)
 
 ## The process from start to finish
 
