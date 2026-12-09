@@ -12,6 +12,25 @@ LANGUAGES = {"pt": "pt-BR", "en": "en", "es": "es"}
 SITE = ROOT / "guia"
 
 
+def video_markup(data, relative):
+    players = []
+    for suffix, size, width in (("169", "16:9", 850), ("916", "9:16", 340)):
+        name = f"{SLUG}-{suffix}"
+        if not (SITE / "videos" / f"{name}.mp4").is_file():
+            continue
+        name = relative + "videos/" + name
+        label = html.escape(data["videoTitle"]) + " — " + size
+        ratio = size.replace(":", "/")
+        players.append(
+            f'<p><video class="video-frame" style="aspect-ratio:{ratio};max-width:{width}px" '
+            f'aria-label="{label}" controls preload="none" playsinline poster="{name}.jpg">'
+            f'<source src="{name}.mp4" type="video/mp4"></video></p>'
+        )
+    if not players:
+        return f'<p>{html.escape(data["videoPending"])}</p><a href="#caso">{html.escape(data["caseLink"])}</a>'
+    return "\n  ".join(players)
+
+
 def render(language, data, template):
     relative = "" if language == "pt" else "../"
     links = []
@@ -41,6 +60,7 @@ def render(language, data, template):
         "SLUG": SLUG,
         "REPO_URL": REPO,
         "asset": relative + "assets/",
+        "videoMarkup": video_markup(data, relative),
         "languages": '<span class="lang">' + "".join(links) + "</span>",
         "skillList": "\n".join(skills),
         "caseButtons": "".join(cases),
