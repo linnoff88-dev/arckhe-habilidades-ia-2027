@@ -1,0 +1,113 @@
+{
+  "title": "Habilidades de IA 2027",
+  "hero": "Ya usas IA. ¿Puedes demostrar qué resultados aporta?",
+  "lead": "Descubre qué habilidades te faltan y convierte una tarea atrasada en un proceso que puedas probar, aprobar y mostrar.",
+  "start": "Ver qué puedo hacer ya",
+  "caseLink": "Ver un caso completo",
+  "summaryTitle": "Del primer borrador a la prueba de valor",
+  "summary": "Habilidades de IA 2027 es un laboratorio gratuito para quienes ya han usado un chat de IA y quieren aplicar sus resultados en el trabajo. Practicarás con una tarea habitual: preparar una propuesta después de una reunión. El ejercicio abarca desde la preparación hasta la revisión y la medición del tiempo. Para empezar, solo tienes que abrir esta página en un navegador.",
+  "videoTitle": "Video del proyecto",
+  "videoPending": "El vídeo seguirá la propuesta desde la primera solicitud hasta la aprobación.",
+  "mapTitle": "Las diez habilidades",
+  "mapIntro": "Abre cada habilidad para ver qué hacer y qué evidencia guardar. Márcala cuando ya puedas repetir el ejercicio en la práctica.",
+  "done": "Ya puedo demostrarla",
+  "next": "Siguiente práctica",
+  "allDone": "Has marcado las diez habilidades. Ahora compara dos resultados reales y muestra lo que aprendiste.",
+  "count": "de 10 habilidades demostradas",
+  "caseTitle": "Una propuesta atrasada se convierte en un proceso que se puede probar",
+  "caseBody": "El equipo de una empresa ficticia habla con el cliente el lunes. La propuesta queda pendiente porque hay que comprobar el alcance, el precio y el plazo en distintos lugares. El primer experimento se centra en la preparación de la propuesta. La revisión sigue a cargo de la persona responsable de la negociación.",
+  "simTitle": "Practica con tres situaciones",
+  "simIntro": "Elige una situación y sigue el recorrido de la propuesta. Los datos son ficticios.",
+  "scenarios": [
+    [
+      "Datos completos",
+      "Borrador para revisión",
+      "El registro contiene el alcance y el plazo. La tabla comercial indica el precio vigente. La IA puede redactar el texto y la responsable compara el borrador con los registros antes de aprobarlo."
+    ],
+    [
+      "Falta el precio",
+      "Esperar la información",
+      "La regla detecta que el servicio no tiene un precio vigente. El proceso se detiene antes de redactar la propuesta e indica qué dato hay que pedir."
+    ],
+    [
+      "Descuento excepcional",
+      "Decisión humana",
+      "El descuento solicitado queda fuera de la política comercial. La responsable evalúa la excepción. Hasta que se tome una decisión, la propuesta queda pendiente."
+    ]
+  ],
+  "briefTitle": "Aplica el ejercicio a tu propia tarea",
+  "briefIntro": "Copia la solicitud y sustituye los campos entre corchetes. Si los datos son sensibles, usa un ejemplo anonimizado o ficticio.",
+  "brief": "Prepara un borrador de [entrega] para [público]. El objetivo es [resultado]. Usa solo [documentos ou dados liberados]. Para que el resultado sea bueno, debe cumplir [critérios verificáveis]. Evita [erros que dão retrabalho]. Si falta un dato indispensable, indica cuál. Al final, muestra de dónde proviene cada dato importante y qué puntos requieren revisión humana.",
+  "copy": "Copiar plantilla",
+  "copied": "Plantilla copiada",
+  "copyError": "Selecciona el texto de la plantilla para copiarlo.",
+  "measureTitle": "Mide cuánto tiempo ahorras de verdad",
+  "measureIntro": "Compara tareas equivalentes. Incluye el tiempo de revisión en el nuevo proceso. Los valores iniciales solo sirven para la simulación.",
+  "before": "Minutos con el proceso anterior",
+  "draft": "Minutos de preparación",
+  "review": "Minutos de revisión",
+  "compare": "Diferencia por tarea",
+  "minutes": "min",
+  "evidence": "Guarda un caso normal, uno en el que falte un dato y otro con una excepción. Registra el tiempo antes y después, cuántos casos superaron la prueba en cada intento y quién los revisó. Resume el resultado en una página y muéstraselo a quien usa lo que entregas.",
+  "kitTitle": "Kit y guía práctica",
+  "kitText": "Abre la ficha para copiar la plantilla en tu editor de texto. Importa el archivo de casos de prueba en tu hoja de cálculo. La guía explica cómo preparar el piloto y en qué etapas mantener la aprobación humana.",
+  "kit": "Abrir el kit en GitHub",
+  "playbook": "Leer la guía práctica",
+  "theme": "Cambiar de tema",
+  "skills": [
+    [
+      "Crea el hábito",
+      "Elige una tarea que se repita y usa la IA para hacer una primera versión. Cronometra cuánto tardas en completarla manualmente antes de cambiar el proceso.",
+      "Un ejemplo manual y otro con ayuda de la IA, con tiempos y condiciones comparables."
+    ],
+    [
+      "Define el encargo",
+      "Explica quién recibirá el resultado, qué objetivo tiene, qué datos se pueden usar, cómo reconocer un buen resultado y qué errores obligan a rehacer el trabajo.",
+      "Una solicitud con criterios que otra persona pueda aplicar."
+    ],
+    [
+      "Exige evidencias",
+      "Para cada dato importante, localiza el registro del que procede. Guarda ejemplos con el resultado esperado para repetir la comprobación cuando cambies una instrucción.",
+      "Un conjunto de casos con sus resultados esperados y observados."
+    ],
+    [
+      "Convierte las correcciones en criterios",
+      "Distingue los errores de hecho de las decisiones editoriales. Convierte una corrección recurrente en una regla e incluye un ejemplo de un buen resultado.",
+      "Una regla escrita y una segunda ejecución que la aplique."
+    ],
+    [
+      "Detecta dónde se atasca el trabajo",
+      "Haz el seguimiento de una entrega real hasta el final. Identifica en qué etapa se acumula el trabajo y qué retraso afecta al resultado.",
+      "Un cuello de botella identificado y medido antes del piloto."
+    ],
+    [
+      "Desglosa el proceso en decisiones",
+      "Describe qué inicia la tarea, qué información entra, qué decisiones se toman y qué resultado sale. Asigna cada etapa a una regla, a la IA o a alguien del equipo.",
+      "Un flujo de trabajo que indica quién o qué se encarga de cada etapa."
+    ],
+    [
+      "Usa reglas para lo previsible",
+      "Consulta el precio en la tabla y comprueba los campos obligatorios con reglas fijas. Usa la IA para redactar o interpretar texto cuando marque la diferencia.",
+      "Una etapa previsible que funciona sin un modelo de IA."
+    ],
+    [
+      "Limita el acceso",
+      "Da a quien redacta acceso únicamente a los datos aprobados y al espacio de borradores. Deja fuera de las herramientas disponibles las operaciones externas, como el envío.",
+      "Una lista de permisos y una prueba que demuestre que la función de envío no está disponible."
+    ],
+    [
+      "Asigna un responsable y guarda un historial",
+      "Registra los datos de entrada, la decisión, quién la revisó y la versión del procedimiento. Deriva las excepciones a quien tiene la autoridad para decidir.",
+      "Un caso detenido por un motivo claro y un historial que permita reconstruir lo ocurrido."
+    ],
+    [
+      "Muestra el resultado",
+      "Reúne el tiempo medido, la muestra utilizada y la calidad observada. Presenta el antes y el después a quien recibe el trabajo.",
+      "Una ficha de evidencias presentada a alguien que pueda darte su opinión."
+    ]
+  ],
+  "why": "En 2027, a medida que los modelos se encargan de más etapas de una tarea, redactar la solicitud es solo el comienzo. Comprobar los resultados, limitar las acciones y medir el trabajo pasan a formar parte de la rutina.",
+  "pilotFile": "Abrir la ficha del piloto",
+  "testFile": "Descargar los casos de prueba",
+  "badMinutes": "Introduce los tres tiempos con valores iguales o superiores a cero."
+}

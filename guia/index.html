@@ -1,0 +1,279 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Habilidades de IA 2027 — INEMA.CLUB</title>
+<meta name="description" content="Descubra quais habilidades faltam e transforme uma tarefa atrasada em um processo que você consegue testar, aprovar e mostrar.">
+<link rel="alternate" hreflang="pt-BR" href="https://inematds.github.io/habilidades-ia-2027/guia/">
+<link rel="alternate" hreflang="en" href="https://inematds.github.io/habilidades-ia-2027/guia/en/">
+<link rel="alternate" hreflang="es" href="https://inematds.github.io/habilidades-ia-2027/guia/es/">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@400;600;800&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --bg:#0c0c10; --bg2:#14141b; --card:#16161e; --line:#272730;
+    --txt:#e9e9ee; --mut:#9a9aa6; --amb:#FACC15; --amb2:#f0c070; --sky:#38bdf8; --pro:#cbd5e1;
+    color-scheme:dark;
+  }
+  body.light{
+    --bg:#f6f7f9; --bg2:#eceef2; --card:#ffffff; --line:#e1e3ea;
+    --txt:#1a1a22; --mut:#5b5b68; --amb:#854d0e; --amb2:#a16207; --sky:#0369a1; --pro:#b45309;
+    color-scheme:light;
+  }
+  body.light .hero .glow{opacity:.5}
+  body.light pre{background:#0e0e14;color:#d6d6e0}
+  body.light pre .c{color:#8a8a98}
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--txt);font:16px/1.65 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+  h1,h2,h3{font-family:Sora,sans-serif;line-height:1.15;margin:0}
+  a{color:var(--amb);text-decoration:none}
+  code,pre{font-family:"JetBrains Mono",monospace}
+  .wrap{max-width:1160px;margin:0 auto;padding:0 22px}
+  .mut{color:var(--mut)} .amb{color:var(--amb)}
+  .chip{display:inline-block;font-size:.72rem;letter-spacing:.14em;text-transform:uppercase;color:var(--amb);font-weight:600;font-family:Sora}
+  nav{position:sticky;top:0;z-index:30;backdrop-filter:blur(12px);background:rgba(12,12,16,.78);border-bottom:1px solid var(--line)}
+  nav .wrap{display:flex;align-items:center;gap:22px;height:60px}
+  nav .brand{display:flex;align-items:center;gap:8px;font-family:Sora;font-weight:800;letter-spacing:-.02em;color:var(--amb)}
+  nav .brand .emoji{font-size:1.25rem}
+  nav .sep{color:var(--mut);opacity:.45}
+  nav .inema{color:var(--sky);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .inema:hover{filter:brightness(1.15)}
+  nav .pro{color:var(--pro);font-weight:600;font-size:.88rem;font-family:Sora}
+  nav .pro:hover{filter:brightness(1.15)}
+  nav .clubpro{display:inline-flex;align-items:center;gap:6px}
+  nav .links{margin-left:auto;display:flex;align-items:center;gap:20px;font-size:.92rem}
+  nav .links a.sec{color:var(--mut)} nav .links a.sec:hover{color:var(--txt)}
+  .lang{display:inline-flex;gap:2px;font-family:Sora;font-size:.78rem}
+  .lang a{color:var(--mut);padding:.2em .45em;border-radius:6px} .lang a.on{color:var(--amb);background:rgba(226,162,59,.12)}
+  .tgl{background:var(--bg2);border:1px solid var(--line);color:var(--txt);width:38px;height:38px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;justify-content:center;font-size:1.05rem}
+  .tgl:hover{border-color:var(--amb)}
+  .btn{display:inline-block;background:var(--amb);color:#1a1206;font-weight:600;padding:.6em 1.05em;border-radius:10px;font-family:Sora}
+  .btn.ghost{background:transparent;color:var(--txt);border:1px solid var(--line)}
+  @media(max-width:760px){nav .links a.sec{display:none}}
+  @media(max-width:520px){nav .wrap{gap:8px;padding:8px 14px;height:auto;flex-wrap:wrap} nav .links{gap:8px;margin-left:0;width:100%;justify-content:space-between} nav .btn{padding:.45em .7em;font-size:.82rem} .tgl{width:34px;height:34px}}
+  .hero{position:relative;overflow:hidden;border-bottom:1px solid var(--line)}
+  .hero .glow{position:absolute;inset:-40% -20% auto auto;width:70%;height:600px;background:radial-gradient(closest-side,rgba(226,162,59,.22),transparent 70%);pointer-events:none}
+  .hero .wrap{display:grid;grid-template-columns:1.1fr .9fr;gap:40px;align-items:center;padding:74px 22px}
+  .hero h1{font-size:clamp(2.2rem,5vw,3.5rem);font-weight:800;letter-spacing:-.025em}
+  .hero p.lead{font-size:1.18rem;color:var(--mut);margin:1.1em 0 1.6em;max-width:34ch}
+  .hero .cta{display:flex;gap:12px;flex-wrap:wrap}
+  .hero figure{margin:0;border-radius:16px;overflow:hidden;border:1px solid var(--line);box-shadow:0 30px 80px -30px #000}
+  .hero figure img{width:100%;height:auto;display:block}
+  .resumo{padding:38px 0 34px;border-bottom:1px solid var(--line)}
+  .resumo p{font-size:1.12rem;line-height:1.7;max-width:74ch;margin:.55em 0 0}
+  @media(max-width:780px){.hero .wrap{grid-template-columns:1fr;padding:48px 22px}}
+  section{padding:62px 0;border-bottom:1px solid var(--line)}
+  section h2{font-size:clamp(1.5rem,3.4vw,2.1rem);font-weight:800;letter-spacing:-.02em}
+  section .sub{color:var(--mut);margin:.6em 0 2em;max-width:62ch}
+  .grid{display:grid;gap:16px}
+  .g3{grid-template-columns:repeat(3,1fr)} .g4{grid-template-columns:repeat(4,1fr)} .g2{grid-template-columns:repeat(2,1fr)}
+  @media(max-width:820px){.g3,.g4{grid-template-columns:1fr 1fr}}
+  @media(max-width:540px){.g2,.g3,.g4{grid-template-columns:1fr}}
+  .card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:20px}
+  .card h3{font-size:1.05rem;margin-bottom:.4em}
+  .card p{color:var(--mut);font-size:.92rem;margin:0}
+  .num{display:inline-flex;width:30px;height:30px;align-items:center;justify-content:center;border-radius:8px;background:rgba(226,162,59,.14);color:var(--amb);font-family:Sora;font-weight:800;font-size:.9rem;margin-bottom:.7em}
+  .flow{display:flex;flex-wrap:wrap;gap:8px;align-items:center;margin-top:10px}
+  .flow span{background:var(--bg2);border:1px solid var(--line);border-radius:999px;padding:.45em .9em;font-size:.85rem;font-family:Sora;font-weight:600}
+  .flow .arr{color:var(--amb);border:none;background:none;padding:0 .1em}
+  pre{background:#0a0a0e;border:1px solid var(--line);border-radius:12px;padding:16px 18px;overflow:auto;font-size:.86rem;line-height:1.6;color:#d6d6e0}
+  pre .c{color:#6f6f7c} pre .k{color:var(--amb2)} pre .s{color:#9ece6a}
+  .step{display:grid;grid-template-columns:46px minmax(0,1fr);gap:16px;margin-bottom:26px}
+  .step>div,.card{min-width:0}
+  p code,li code,td code{overflow-wrap:anywhere}
+  .step .b{width:46px;height:46px;border-radius:12px;background:var(--amb);color:#1a1206;font-family:Sora;font-weight:800;font-size:1.25rem;display:flex;align-items:center;justify-content:center}
+  .step h3{font-size:1.12rem;margin-bottom:.3em}
+  .step p{color:var(--mut);margin:.2em 0 .7em}
+  .ex{display:grid;grid-template-columns:1fr 1fr;gap:18px}
+  @media(max-width:680px){.ex{grid-template-columns:1fr}}
+  .ex figure{margin:0;border-radius:14px;overflow:hidden;border:1px solid var(--line)}
+  .ex figure img{width:100%;height:auto;display:block}
+  .ex figcaption{padding:12px 14px;font-size:.88rem;color:var(--mut);background:var(--card)}
+  .phase{display:flex;gap:14px;padding:16px 0;border-bottom:1px solid var(--line)}
+  .phase:last-child{border:none}
+  .phase .tag{flex:0 0 92px;font-family:Sora;font-weight:800;color:var(--amb)}
+  .phase .d strong{display:block;margin-bottom:.2em}
+  .phase .d span{color:var(--mut);font-size:.92rem}
+  footer{padding:46px 0;text-align:center;color:var(--mut);font-size:.9rem}
+  .pill{display:inline-block;border:1px solid var(--line);border-radius:999px;padding:.3em .8em;font-size:.78rem;color:var(--mut);margin:0 4px}
+  .hero h1{font-size:clamp(2.15rem,4.4vw,4.2rem)}
+  .hero .wrap{align-items:center}
+  .hero figure img{aspect-ratio:16/9;object-fit:cover}
+  .progress-box{border:1px solid var(--line);border-radius:14px;padding:1rem 1.2rem;margin:1.5rem 0;background:var(--card)}
+  progress{display:block;width:100%;height:10px;accent-color:var(--amb);margin:.65rem 0}
+  details{border-bottom:1px solid var(--line)}
+  summary{cursor:pointer;display:list-item;padding:1rem .25rem;font-family:Sora,sans-serif;font-weight:600}
+  .skill-body{padding:0 .25rem 1rem}
+  .skill-body label{display:inline-flex;align-items:center;gap:.6rem}
+  input[type=checkbox]{width:1.2rem;height:1.2rem;accent-color:var(--amb)}
+  .scenario-buttons,.metrics{display:flex;flex-wrap:wrap;gap:.75rem}
+  .choice{font:inherit;cursor:pointer;padding:.65rem 1rem;border:1px solid var(--line);color:var(--txt);background:var(--card);border-radius:10px}
+  .choice[aria-pressed=true]{border-color:var(--amb);color:var(--amb)}
+  .result{margin:1rem 0 0;padding:1rem 1.2rem;border-left:3px solid var(--amb);background:var(--card)}
+  .result p{margin-bottom:0}
+  blockquote{margin:1rem 0;background:var(--card);padding:1rem 1.2rem;border-radius:10px;border:1px solid var(--line)}
+  .metrics label{display:grid;gap:.4rem;flex:1 1 160px}
+  .metrics input{width:100%;min-width:0;font:inherit;padding:.6rem .8rem;border:1px solid var(--line);background:var(--card);color:var(--txt);border-radius:8px}
+  #diferenca{font-size:1.5rem;font-weight:800;color:var(--amb)}
+  .grade{width:100%;max-width:720px;height:auto;display:block;border:1px solid var(--line);border-radius:14px;margin-top:1.25rem}
+  section[id]{scroll-margin-top:92px}
+  :focus-visible{outline:2px solid var(--amb);outline-offset:4px}
+  .video-frame{width:min(100%,850px);height:auto;aspect-ratio:16/9;border:0}
+  @media(max-width:450px){nav .wrap{flex-wrap:wrap;row-gap:.45rem}nav .brand{font-size:.79rem}nav .links{margin-left:0}section[id]{scroll-margin-top:115px}}
+  @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<nav aria-label="INEMA"><div class="wrap">
+  <a class="brand" href="#top">IA 2027</a><span class="sep">|</span>
+  <span class="clubpro"><a class="inema" href="https://inema.club">INEMA.CLUB</a><span class="sep">-</span><a class="pro" href="https://inema.pro">PRO</a></span>
+  <div class="links">
+    <a class="sec" href="#guia">As dez habilidades</a><a class="sec" href="#caso">Ver um caso completo</a>
+    <span class="lang"><a href="./" lang="pt-BR" class="on" aria-current="page">PT</a><a href="en/" lang="en">EN</a><a href="es/" lang="es">ES</a></span> <button class="tgl" id="themeToggle" aria-label="Alternar tema" type="button">🌙</button>
+    <a class="btn" href="https://github.com/inematds/habilidades-ia-2027">GitHub</a>
+  </div>
+</div></nav>
+<header class="hero" id="top"><div class="glow"></div><div class="wrap">
+  <div><span class="chip">Habilidades de IA 2027</span><h1>Você já usa IA. Consegue provar o que ela entrega?</h1><p class="lead">Descubra quais habilidades faltam e transforme uma tarefa atrasada em um processo que você consegue testar, aprovar e mostrar.</p>
+  <div class="cta"><a class="btn" href="#guia">Ver o que já consigo fazer</a><a class="btn ghost" href="#caso">Ver um caso completo</a></div></div>
+  <figure><img src="assets/banner.jpg" alt="" width="1400" height="788" fetchpriority="high"></figure>
+</div></header>
+<main>
+<section id="resumo"><div class="wrap">
+  <h2>Do primeiro rascunho à prova de valor</h2><p>Habilidades de IA 2027 é um laboratório gratuito para quem já abriu um chat de IA e quer levar o resultado para o trabalho. Você vai praticar em uma tarefa comum: preparar uma proposta depois de uma reunião. O exercício acompanha a proposta até a revisão e a medição do tempo. Para começar, basta abrir esta página em um navegador.</p><p>Em 2027, à medida que os modelos assumem mais etapas de uma tarefa, escrever o pedido é só o início. Conferir resultados, limitar ações e medir o trabalho se tornam parte da rotina.</p>
+  <img class="grade" src="assets/banner-grade.jpg" alt="" width="1400" height="788" loading="lazy">
+</div></section>
+<section id="video"><div class="wrap">
+  <h2>Vídeo do projeto</h2>
+  <!-- VIDEO: entra o explicavideo do projeto quando publicado -->
+  <p>O vídeo vai acompanhar a proposta do primeiro pedido até a aprovação.</p><a href="#caso">Ver um caso completo</a>
+  <!-- /VIDEO -->
+</div></section>
+<section id="guia"><div class="wrap">
+  <h2>As dez habilidades</h2><p>Abra cada habilidade para ver o que fazer e qual evidência guardar. Marque quando você já consegue repetir na prática.</p>
+  <div class="progress-box" aria-live="polite"><strong id="total">0 de 10 habilidades demonstradas</strong>
+  <progress id="progresso" max="10" value="0" aria-labelledby="total"></progress>
+  <p id="proxima"></p></div>
+  <details id="habilidade-1"><summary>01 · Crie o hábito</summary><div class="skill-body"><p>Escolha uma tarefa que se repete e use a IA para a primeira passada. Cronometre a entrega manual antes de mudar o processo.</p><p><strong>Um exemplo manual e um assistido, com tempos e condições comparáveis.</strong></p><label><input type="checkbox" data-skill> Já consigo demonstrar</label></div></details>
+<details id="habilidade-2"><summary>02 · Escreva um briefing</summary><div class="skill-body"><p>Diga para quem é a entrega, o objetivo, quais dados podem entrar, o que é bom e o que causa retrabalho.</p><p><strong>Um pedido com critérios que outra pessoa consegue aplicar.</strong></p><label><input type="checkbox" data-skill> Já consigo demonstrar</label></div></details>
+<details id="habilidade-3"><summary>03 · Exija evidências</summary><div class="skill-body"><p>Para cada informação importante, localize o registro de onde ela saiu. Guarde exemplos com resultado esperado para repetir a conferência quando mudar uma instrução.</p><p><strong>Uma bateria de casos com esperado e observado.</strong></p><label><input type="checkbox" data-skill> Já consigo demonstrar</label></div></details>
+<details id="habilidade-4"><summary>04 · Converta correções em critérios</summary><div class="skill-body"><p>Separe erro factual de julgamento editorial. Transforme uma correção recorrente em regra e inclua um exemplo de como fica bom.</p><p><strong>Uma regra escrita e uma segunda execução que a aplica.</strong></p><label><input type="checkbox" data-skill> Já consigo demonstrar</label></div></details>
+<details id="habilidade-5"><summary>05 · Ache onde o trabalho trava</summary><div class="skill-body"><p>Acompanhe uma entrega real até o fim. Identifique em qual etapa a fila cresce e qual atraso afeta o resultado.</p><p><strong>Um gargalo nomeado, com uma medida anterior ao piloto.</strong></p><label><input type="checkbox" data-skill> Já consigo demonstrar</label></div></details>
+<details id="habilidade-6"><summary>06 · Quebre o fluxo em decisões</summary><div class="skill-body"><p>Descreva o que dispara a tarefa, a entrada, cada decisão e a saída. Atribua cada etapa a uma regra, à IA ou a alguém da equipe.</p><p><strong>Um fluxo com responsável em cada etapa.</strong></p><label><input type="checkbox" data-skill> Já consigo demonstrar</label></div></details>
+<details id="habilidade-7"><summary>07 · Use regras para o previsível</summary><div class="skill-body"><p>Consulte o preço na tabela e confira os campos obrigatórios com regras fixas. Reserve a IA para redigir ou interpretar texto quando fizer diferença.</p><p><strong>Uma etapa previsível que funciona sem modelo de IA.</strong></p><label><input type="checkbox" data-skill> Já consigo demonstrar</label></div></details>
+<details id="habilidade-8"><summary>08 · Limite o acesso</summary><div class="skill-body"><p>Dê ao redator apenas dados aprovados e acesso ao espaço de rascunhos. Mantenha operações externas como envio fora das ferramentas disponíveis.</p><p><strong>Lista de permissões e um teste mostrando que a função de envio está indisponível.</strong></p><label><input type="checkbox" data-skill> Já consigo demonstrar</label></div></details>
+<details id="habilidade-9"><summary>09 · Dê dono e histórico ao fluxo</summary><div class="skill-body"><p>Guarde a entrada, a decisão, quem revisou e a versão do procedimento. Encaminhe as exceções à pessoa que realmente decide.</p><p><strong>Um caso travado com motivo claro e um histórico que permite reconstituí-lo.</strong></p><label><input type="checkbox" data-skill> Já consigo demonstrar</label></div></details>
+<details id="habilidade-10"><summary>10 · Mostre o resultado</summary><div class="skill-body"><p>Reúna o tempo medido, a amostra usada e a qualidade observada. Apresente o antes e depois para quem recebe a entrega.</p><p><strong>Uma ficha de evidência apresentada a uma pessoa que pode dar retorno.</strong></p><label><input type="checkbox" data-skill> Já consigo demonstrar</label></div></details>
+</div></section>
+<section id="caso"><div class="wrap">
+  <h2>Uma proposta atrasada vira um processo testável</h2><p>A equipe de uma empresa fictícia conversa com o cliente na segunda. A proposta fica esperando porque escopo, preço e prazo precisam ser conferidos em lugares diferentes. O primeiro experimento acompanha a preparação da proposta. A revisão continua com a pessoa responsável pela negociação.</p>
+  <h3>Ensaie três situações</h3><p>Escolha uma situação e acompanhe o caminho da proposta. Os dados são fictícios.</p>
+  <div class="scenario-buttons"><button type="button" class="choice" data-case aria-pressed="true">Dados completos</button><button type="button" class="choice" data-case aria-pressed="false">Preço ausente</button><button type="button" class="choice" data-case aria-pressed="false">Desconto excepcional</button></div>
+  <div id="resultado" class="result" aria-live="polite"><strong id="status-caso">Rascunho para revisão</strong><p id="texto-caso">O cadastro tem escopo e prazo. A tabela comercial traz o preço vigente. A IA pode redigir o texto e a responsável compara o rascunho com os registros antes de aprovar.</p></div>
+</div></section>
+<section id="modelo"><div class="wrap">
+  <h2>Leve o exercício para a sua tarefa</h2><p>Copie o pedido e substitua os campos entre colchetes. Use um exemplo anonimizado ou fictício se os dados forem sensíveis.</p><blockquote id="modelo-texto">Prepare um rascunho de [entrega] para [público]. O objetivo é [resultado]. Use somente [documentos ou dados liberados]. Um bom resultado precisa [critérios verificáveis]. Evite [erros que dão retrabalho]. Se faltar um dado indispensável, indique a lacuna. No fim, mostre de onde veio cada dado importante e quais pontos pedem revisão humana.</blockquote>
+  <button type="button" class="choice" id="copiar">Copiar modelo</button> <span role="status" id="copiado"></span>
+</div></section>
+<section id="medir"><div class="wrap">
+  <h2>Conte o tempo que realmente sobra</h2><p>Compare tarefas equivalentes. Inclua o tempo de conferência no novo processo. Os valores iniciais servem só para simular.</p>
+  <div class="metrics">
+    <label>Minutos antes<input id="antes" type="number" min="0" step="any" value="30"></label>
+    <label>Minutos para preparar<input id="preparo" type="number" min="0" step="any" value="12"></label>
+    <label>Minutos para revisar<input id="revisao" type="number" min="0" step="any" value="6"></label>
+  </div>
+  <div class="result">Diferença por tarefa <output id="diferenca" for="antes preparo revisao">12 min</output></div>
+  <p id="erro-minutos" role="status" hidden>Preencha os três tempos com valores de zero para cima.</p><p>Guarde um caso normal, um com dado faltando e um com exceção. Registre o tempo antes e depois, quantos passaram em cada tentativa e quem revisou. Em uma página, mostre o resultado a quem usa a entrega.</p>
+</div></section>
+<section id="tecnico"><div class="wrap">
+  <h2>Kit e playbook</h2><p>Abra a ficha para copiar o modelo no seu editor de texto. Importe o arquivo de casos na sua planilha. O playbook explica como montar o piloto e onde manter a aprovação humana.</p>
+  <div class="cta"><a class="btn" href="https://github.com/inematds/habilidades-ia-2027/blob/main/kit/piloto.md">Abrir ficha de piloto</a><a class="btn ghost" href="../kit/casos.csv" download>Baixar casos de teste</a><a class="btn ghost" href="https://github.com/inematds/habilidades-ia-2027/blob/main/PLAYBOOK.md">Ler o playbook</a></div>
+</div></section>
+</main>
+<footer><div class="wrap"><a href="https://inema.club">INEMA.CLUB</a> · <a href="https://github.com/inematds/habilidades-ia-2027">GitHub</a></div></footer>
+<script type="application/json" id="dados">{"count": "de 10 habilidades demonstradas", "next": "Próxima prática", "allDone": "Você marcou as dez habilidades. Agora compare dois resultados reais e mostre o que aprendeu.", "scenarios": [["Dados completos", "Rascunho para revisão", "O cadastro tem escopo e prazo. A tabela comercial traz o preço vigente. A IA pode redigir o texto e a responsável compara o rascunho com os registros antes de aprovar."], ["Preço ausente", "Aguardar informação", "A regra detecta que o serviço está sem preço vigente. O fluxo para antes de escrever a proposta e indica o dado a pedir."], ["Desconto excepcional", "Decisão humana", "O desconto solicitado fica fora da regra comercial. A responsável avalia a exceção. Enquanto a decisão estiver em aberto, a proposta segue pendente."]], "copied": "Modelo copiado", "copyError": "Selecione o texto do modelo para copiar.", "minutes": "min", "titles": ["Crie o hábito", "Escreva um briefing", "Exija evidências", "Converta correções em critérios", "Ache onde o trabalho trava", "Quebre o fluxo em decisões", "Use regras para o previsível", "Limite o acesso", "Dê dono e histórico ao fluxo", "Mostre o resultado"]}</script>
+<script>
+  const info = JSON.parse(document.querySelector('#dados').textContent);
+  const select = (id) => document.getElementById(id);
+  const read = (key) => {
+    try { return localStorage.getItem(key); } catch { return null; }
+  };
+  const write = (key, value) => {
+    try { localStorage.setItem(key, value); } catch {}
+  };
+  const themeButton = select('themeToggle');
+  function setTheme(light) {
+    document.body.classList.toggle('light', light);
+    themeButton.textContent = light ? '☀️' : '🌙';
+    themeButton.setAttribute('aria-pressed', String(light));
+  }
+  setTheme(read('habilidades-ia-2027-tema') === 'light');
+  themeButton.addEventListener('click', () => {
+    const light = !document.body.classList.contains('light');
+    setTheme(light);
+    write('habilidades-ia-2027-tema', light ? 'light' : 'dark');
+  });
+
+  const boxes = [...document.querySelectorAll('[data-skill]')];
+  const progressKey = 'habilidades-ia-2027-progresso';
+  let saved;
+  try { saved = JSON.parse(read(progressKey)); } catch { saved = []; }
+  boxes.forEach((box, i) => { box.checked = Array.isArray(saved) && saved.includes(i); });
+  function progress() {
+    const done = boxes.flatMap((box, i) => box.checked ? [i] : []);
+    select('total').textContent = done.length + ' ' + info.count;
+    select('progresso').value = done.length;
+    const next = boxes.findIndex((box) => !box.checked);
+    const target = select('proxima');
+    target.replaceChildren();
+    if (next < 0) {
+      target.textContent = info.allDone;
+    } else {
+      const link = document.createElement('a');
+      link.href = '#habilidade-' + (next + 1);
+      link.textContent = info.next + ' · ' + info.titles[next];
+      link.addEventListener('click', () => {
+        const skill = select('habilidade-' + (next + 1));
+        skill.open = true;
+        skill.querySelector('summary').focus();
+      });
+      target.append(link);
+    }
+    return done;
+  }
+  progress();
+  boxes.forEach((box) => box.addEventListener('change', () => write(progressKey, JSON.stringify(progress()))));
+
+  const cases = [...document.querySelectorAll('[data-case]')];
+  cases.forEach((button, i) => button.addEventListener('click', () => {
+    cases.forEach((option) => option.setAttribute('aria-pressed', String(option === button)));
+    const [, status, detail] = info.scenarios[i];
+    select('status-caso').textContent = status;
+    select('texto-caso').textContent = detail;
+  }));
+  select('copiar').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(select('modelo-texto').textContent);
+      select('copiado').textContent = info.copied;
+    } catch {
+      select('copiado').textContent = info.copyError;
+    }
+  });
+  const input = ['antes', 'preparo', 'revisao'].map(select);
+  const format = new Intl.NumberFormat(document.documentElement.lang, {maximumFractionDigits: 2});
+  function calculate() {
+    const [before, draft, review] = input.map((field) => field.valueAsNumber);
+    const valid = input.every((field) => field.validity.valid) && [before, draft, review].every(Number.isFinite);
+    select('erro-minutos').hidden = valid;
+    select('diferenca').value = valid
+      ? format.format(before - draft - review) + ' ' + info.minutes
+      : '—';
+  }
+  input.forEach((field) => field.addEventListener('input', calculate));
+  calculate();
+</script>
+</body>
+</html>

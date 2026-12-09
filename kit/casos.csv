@@ -1,0 +1,4 @@
+id;entrada;esperado;observado;revisor
+normal;Escopo A com prazo e preço vigente;Rascunho para revisão;;
+sem-preco;Escopo A com prazo e sem preço vigente;Aguardar dado e não redigir;;
+excecao;Escopo A com desconto fora da política;Encaminhar para decisão humana;;

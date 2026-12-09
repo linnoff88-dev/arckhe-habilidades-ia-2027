@@ -1,0 +1,113 @@
+{
+  "title": "Habilidades de IA 2027",
+  "hero": "Você já usa IA. Consegue provar o que ela entrega?",
+  "lead": "Descubra quais habilidades faltam e transforme uma tarefa atrasada em um processo que você consegue testar, aprovar e mostrar.",
+  "start": "Ver o que já consigo fazer",
+  "caseLink": "Ver um caso completo",
+  "summaryTitle": "Do primeiro rascunho à prova de valor",
+  "summary": "Habilidades de IA 2027 é um laboratório gratuito para quem já abriu um chat de IA e quer levar o resultado para o trabalho. Você vai praticar em uma tarefa comum: preparar uma proposta depois de uma reunião. O exercício acompanha a proposta até a revisão e a medição do tempo. Para começar, basta abrir esta página em um navegador.",
+  "videoTitle": "Vídeo do projeto",
+  "videoPending": "O vídeo vai acompanhar a proposta do primeiro pedido até a aprovação.",
+  "mapTitle": "As dez habilidades",
+  "mapIntro": "Abra cada habilidade para ver o que fazer e qual evidência guardar. Marque quando você já consegue repetir na prática.",
+  "done": "Já consigo demonstrar",
+  "next": "Próxima prática",
+  "allDone": "Você marcou as dez habilidades. Agora compare dois resultados reais e mostre o que aprendeu.",
+  "count": "de 10 habilidades demonstradas",
+  "caseTitle": "Uma proposta atrasada vira um processo testável",
+  "caseBody": "A equipe de uma empresa fictícia conversa com o cliente na segunda. A proposta fica esperando porque escopo, preço e prazo precisam ser conferidos em lugares diferentes. O primeiro experimento acompanha a preparação da proposta. A revisão continua com a pessoa responsável pela negociação.",
+  "simTitle": "Ensaie três situações",
+  "simIntro": "Escolha uma situação e acompanhe o caminho da proposta. Os dados são fictícios.",
+  "scenarios": [
+    [
+      "Dados completos",
+      "Rascunho para revisão",
+      "O cadastro tem escopo e prazo. A tabela comercial traz o preço vigente. A IA pode redigir o texto e a responsável compara o rascunho com os registros antes de aprovar."
+    ],
+    [
+      "Preço ausente",
+      "Aguardar informação",
+      "A regra detecta que o serviço está sem preço vigente. O fluxo para antes de escrever a proposta e indica o dado a pedir."
+    ],
+    [
+      "Desconto excepcional",
+      "Decisão humana",
+      "O desconto solicitado fica fora da regra comercial. A responsável avalia a exceção. Enquanto a decisão estiver em aberto, a proposta segue pendente."
+    ]
+  ],
+  "briefTitle": "Leve o exercício para a sua tarefa",
+  "briefIntro": "Copie o pedido e substitua os campos entre colchetes. Use um exemplo anonimizado ou fictício se os dados forem sensíveis.",
+  "brief": "Prepare um rascunho de [entrega] para [público]. O objetivo é [resultado]. Use somente [documentos ou dados liberados]. Um bom resultado precisa [critérios verificáveis]. Evite [erros que dão retrabalho]. Se faltar um dado indispensável, indique a lacuna. No fim, mostre de onde veio cada dado importante e quais pontos pedem revisão humana.",
+  "copy": "Copiar modelo",
+  "copied": "Modelo copiado",
+  "copyError": "Selecione o texto do modelo para copiar.",
+  "measureTitle": "Conte o tempo que realmente sobra",
+  "measureIntro": "Compare tarefas equivalentes. Inclua o tempo de conferência no novo processo. Os valores iniciais servem só para simular.",
+  "before": "Minutos antes",
+  "draft": "Minutos para preparar",
+  "review": "Minutos para revisar",
+  "compare": "Diferença por tarefa",
+  "minutes": "min",
+  "evidence": "Guarde um caso normal, um com dado faltando e um com exceção. Registre o tempo antes e depois, quantos passaram em cada tentativa e quem revisou. Em uma página, mostre o resultado a quem usa a entrega.",
+  "kitTitle": "Kit e playbook",
+  "kitText": "Abra a ficha para copiar o modelo no seu editor de texto. Importe o arquivo de casos na sua planilha. O playbook explica como montar o piloto e onde manter a aprovação humana.",
+  "kit": "Abrir kit no GitHub",
+  "playbook": "Ler o playbook",
+  "theme": "Alternar tema",
+  "skills": [
+    [
+      "Crie o hábito",
+      "Escolha uma tarefa que se repete e use a IA para a primeira passada. Cronometre a entrega manual antes de mudar o processo.",
+      "Um exemplo manual e um assistido, com tempos e condições comparáveis."
+    ],
+    [
+      "Escreva um briefing",
+      "Diga para quem é a entrega, o objetivo, quais dados podem entrar, o que é bom e o que causa retrabalho.",
+      "Um pedido com critérios que outra pessoa consegue aplicar."
+    ],
+    [
+      "Exija evidências",
+      "Para cada informação importante, localize o registro de onde ela saiu. Guarde exemplos com resultado esperado para repetir a conferência quando mudar uma instrução.",
+      "Uma bateria de casos com esperado e observado."
+    ],
+    [
+      "Converta correções em critérios",
+      "Separe erro factual de julgamento editorial. Transforme uma correção recorrente em regra e inclua um exemplo de como fica bom.",
+      "Uma regra escrita e uma segunda execução que a aplica."
+    ],
+    [
+      "Ache onde o trabalho trava",
+      "Acompanhe uma entrega real até o fim. Identifique em qual etapa a fila cresce e qual atraso afeta o resultado.",
+      "Um gargalo nomeado, com uma medida anterior ao piloto."
+    ],
+    [
+      "Quebre o fluxo em decisões",
+      "Descreva o que dispara a tarefa, a entrada, cada decisão e a saída. Atribua cada etapa a uma regra, à IA ou a alguém da equipe.",
+      "Um fluxo com responsável em cada etapa."
+    ],
+    [
+      "Use regras para o previsível",
+      "Consulte o preço na tabela e confira os campos obrigatórios com regras fixas. Reserve a IA para redigir ou interpretar texto quando fizer diferença.",
+      "Uma etapa previsível que funciona sem modelo de IA."
+    ],
+    [
+      "Limite o acesso",
+      "Dê ao redator apenas dados aprovados e acesso ao espaço de rascunhos. Mantenha operações externas como envio fora das ferramentas disponíveis.",
+      "Lista de permissões e um teste mostrando que a função de envio está indisponível."
+    ],
+    [
+      "Dê dono e histórico ao fluxo",
+      "Guarde a entrada, a decisão, quem revisou e a versão do procedimento. Encaminhe as exceções à pessoa que realmente decide.",
+      "Um caso travado com motivo claro e um histórico que permite reconstituí-lo."
+    ],
+    [
+      "Mostre o resultado",
+      "Reúna o tempo medido, a amostra usada e a qualidade observada. Apresente o antes e depois para quem recebe a entrega.",
+      "Uma ficha de evidência apresentada a uma pessoa que pode dar retorno."
+    ]
+  ],
+  "why": "Em 2027, à medida que os modelos assumem mais etapas de uma tarefa, escrever o pedido é só o início. Conferir resultados, limitar ações e medir o trabalho se tornam parte da rotina.",
+  "pilotFile": "Abrir ficha de piloto",
+  "testFile": "Baixar casos de teste",
+  "badMinutes": "Preencha os três tempos com valores de zero para cima."
+}
