@@ -1,4 +1,4 @@
-"""Gera o guia estático de cada idioma (padrão INEMA v2) com o mesmo HTML, CSS e JavaScript.
+"""Gera o guia estático de cada idioma (padrão ARCKHÉ AI v2) com o mesmo HTML, CSS e JavaScript.
 
 Texto: conteudo/pt.json, en.json, es.json (mesmas chaves). Molde: conteudo/pagina.html.
 Rode: python3 gerar.py  → grava guia/index.html, guia/en/index.html e guia/es/index.html.
@@ -10,8 +10,8 @@ import re
 
 ROOT = Path(__file__).resolve().parent
 SLUG = "habilidades-ia-2027"
-REPO = f"https://github.com/inematds/{SLUG}"
-PAGE = f"https://inematds.github.io/{SLUG}/guia/"
+REPO = f"https://github.com/linnoff88-dev/{SLUG}"
+PAGE = f"https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/{SLUG}/guia/"
 LANGUAGES = {"pt": "pt-BR", "en": "en", "es": "es"}
 SITE = ROOT / "guia"
 E = html.escape
@@ -66,7 +66,7 @@ def render(language, data, template):
         "codex": "https://developers.openai.com/codex",
         "chatgpt": "https://chatgpt.com",
         "claudeai": "https://claude.ai",
-        "inema": "https://inema.club",
+        "arckhe": "https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027",
     }
     langs = []
     for code in LANGUAGES:
@@ -138,7 +138,7 @@ def render(language, data, template):
         cards.append(f'<div class="bloco"><h3>{E(title)}</h3><p class="mut">{E(text)} {ls}</p></div>')
     faq = "\n    ".join(f"<details><summary>{E(q)}</summary><p>{E(a)}</p></details>" for q, a in data["faq"])
     fecho_links = "".join(links(data["closeLinks"], urls))
-    footer_links = "\n    ".join(links([["INEMA.CLUB", "inema"], ["GitHub", "repo"]], urls))
+    footer_links = "\n    ".join(links([["ARCKHÉ AI", "arckhe"], ["GitHub", "repo"]], urls))
 
     browser_data = {key: data[key] for key in ("count", "next", "allDone", "scenarios", "copied", "copyNotice",
                                                "copyError", "minutes", "themeLight", "themeDark")}

@@ -1,10 +1,10 @@
 # Habilidades de IA 2027
 
-[![Habilidades de IA 2027: pratique e prove o resultado](guia/assets/banner.jpg)](https://inematds.github.io/habilidades-ia-2027/guia/)
+[![Habilidades de IA 2027: pratique e prove o resultado](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-🎬 Vídeo: [no guia](https://inematds.github.io/habilidades-ia-2027/guia/#video) (a versão no YouTube entra quando for publicada)
+🎬 Vídeo: [no guia](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/#video) (a versão no YouTube entra quando for publicada)
 
 ## O que é
 
@@ -18,7 +18,7 @@ Em 2027, à medida que os modelos assumem mais etapas de uma tarefa, escrever o 
 
 ## 📖 Guia de uso
 
-Guia completo (landing + passo a passo, sem nada técnico): **https://inematds.github.io/habilidades-ia-2027/guia/**
+Guia completo (landing + passo a passo, sem nada técnico): **https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/**
 
 Escolha uma tarefa que dá retrabalho, descubra qual habilidade precisa treinar e ensaie um processo que outras pessoas conseguem conferir. O guia traz dez práticas, três situações simuladas e uma calculadora que inclui o tempo de revisão. Markdown e CSV do kit usam exemplos fictícios em português.
 
@@ -43,7 +43,7 @@ Não há nada para instalar para usar o laboratório: o guia é uma página est�
 | `guia/index.html`, `guia/en/`, `guia/es/` | páginas publicadas (geradas; não edite à mão) |
 | `guia/assets/` | banners por idioma, foto da hero e fotos dos perfis |
 | `guia/videos/` | vídeos 16:9 e 9:16 do projeto, com capas |
-| `conteudo/pagina.html` | molde do guia (CSS, esqueleto do padrão INEMA v2 e JavaScript) |
+| `conteudo/pagina.html` | molde do guia (CSS, esqueleto do padrão ARCKHÉ AI v2 e JavaScript) |
 | `conteudo/pt.json`, `en.json`, `es.json` | todo o texto do guia, com as mesmas chaves nos três idiomas |
 | `gerar.py` | junta o molde e o texto e grava as três páginas |
 | `kit/piloto.md` | ficha de piloto (briefing e tabela de resultado) |
@@ -62,7 +62,7 @@ O `gerar.py` usa Python 3 e a biblioteca padrão. Ele recusa gerar se um idioma 
 
 ## O processo, do início ao fim
 
-1. 🧠 Abra o [guia](https://inematds.github.io/habilidades-ia-2027/guia/) no navegador. Marque o que já consegue demonstrar e escolha a primeira prática pendente. O progresso é salvo no próprio navegador.
+1. 🧠 Abra o [guia](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/) no navegador. Marque o que já consegue demonstrar e escolha a primeira prática pendente. O progresso é salvo no próprio navegador.
 2. 🧠 Abra o [modelo de piloto](kit/piloto.md). Escolha uma tarefa recorrente e escreva o briefing.
 3. 🧠 Ensaie com os [três casos de teste](kit/casos.csv). Compare o observado com o esperado e cronometre a revisão.
 4. 🧠 Siga o [playbook](PLAYBOOK.md) e leve o antes/depois a quem usa a entrega.

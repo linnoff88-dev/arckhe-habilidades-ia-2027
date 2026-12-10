@@ -1,10 +1,10 @@
 # Habilidades de IA 2027
 
-[![Habilidades de IA 2027: practica y demuestra el resultado](guia/assets/banner-es.jpg)](https://inematds.github.io/habilidades-ia-2027/guia/es/)
+[![Habilidades de IA 2027: practica y demuestra el resultado](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-🎬 Video: [en la guía](https://inematds.github.io/habilidades-ia-2027/guia/es/#video) (en portugués; la versión de YouTube se agregará cuando se publique)
+🎬 Video: [en la guía](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/es/#video) (en portugués; la versión de YouTube se agregará cuando se publique)
 
 ## Qué es
 
@@ -18,7 +18,7 @@ En 2027, a medida que los modelos se encargan de más etapas de una tarea, escri
 
 ## 📖 Guía de uso
 
-Guía completa (landing + paso a paso, sin nada técnico): **https://inematds.github.io/habilidades-ia-2027/guia/es/**
+Guía completa (landing + paso a paso, sin nada técnico): **https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/es/**
 
 Elige una tarea que tengas que rehacer a menudo, descubre qué habilidad necesitas practicar y ensaya un proceso que otras personas puedan verificar. La guía incluye diez prácticas, tres situaciones simuladas y una calculadora que tiene en cuenta el tiempo de revisión. Los archivos Markdown y CSV del kit usan ejemplos ficticios en portugués.
 
@@ -43,7 +43,7 @@ No hay nada que instalar para usar el laboratorio: la guía es una página está
 | `guia/index.html`, `guia/en/`, `guia/es/` | páginas publicadas (generadas; no las edites a mano) |
 | `guia/assets/` | banners por idioma, foto principal y fotos de los perfiles |
 | `guia/videos/` | videos 16:9 y 9:16 del proyecto, con portadas |
-| `conteudo/pagina.html` | plantilla de la guía (CSS, esqueleto del estándar INEMA v2 y JavaScript) |
+| `conteudo/pagina.html` | plantilla de la guía (CSS, esqueleto del estándar ARCKHÉ AI v2 y JavaScript) |
 | `conteudo/pt.json`, `en.json`, `es.json` | todo el texto de la guía, con las mismas claves en los tres idiomas |
 | `gerar.py` | une la plantilla y el texto y escribe las tres páginas |
 | `kit/piloto.md` | ficha del piloto (encargo y tabla de resultados, en portugués) |
@@ -62,7 +62,7 @@ python3 gerar.py
 
 ## El proceso, de principio a fin
 
-1. 🧠 Abre la [guía](https://inematds.github.io/habilidades-ia-2027/guia/es/) en el navegador. Marca lo que ya puedes demostrar y elige la primera práctica pendiente. El progreso se guarda en el propio navegador.
+1. 🧠 Abre la [guía](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/es/) en el navegador. Marca lo que ya puedes demostrar y elige la primera práctica pendiente. El progreso se guarda en el propio navegador.
 2. 🧠 Abre la [plantilla de la prueba piloto](kit/piloto.md) (en portugués). Elige una tarea recurrente y redacta el encargo.
 3. 🧠 Ensaya con los [tres casos de prueba](kit/casos.csv). Compara el resultado observado con el esperado y cronometra la revisión.
 4. 🧠 Sigue el [manual operativo](PLAYBOOK.md) (en portugués) y muestra el antes y el después a quienes usan el resultado.

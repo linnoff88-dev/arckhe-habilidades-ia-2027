@@ -1,6 +1,6 @@
 {
   "pageTitle": "Habilidades de IA 2027 — pratique IA no trabalho e prove o resultado",
-  "metaDesc": "Laboratório grátis do INEMA: descubra quais habilidades de IA faltam e transforme uma tarefa atrasada em um processo que você consegue testar, aprovar e mostrar.",
+  "metaDesc": "Laboratório grátis do ARCKHÉ AI: descubra quais habilidades de IA faltam e transforme uma tarefa atrasada em um processo que você consegue testar, aprovar e mostrar.",
   "ogTitle": "Habilidades de IA 2027 — você já usa IA; falta provar o que ela entrega",
   "shortName": "Habilidades de IA 2027",
   "menuLabel": "Seções",
@@ -383,7 +383,7 @@
     ],
     [
       "Onde baixar?",
-      "A ficha de piloto e os casos de teste estão no repositório github.com/inematds/habilidades-ia-2027.",
+      "A ficha de piloto e os casos de teste estão no repositório github.com/linnoff88-dev/arckhe-habilidades-ia-2027.",
       [
         [
           "Abrir a ficha de piloto",
@@ -464,7 +464,7 @@
     ]
   ],
   "footerLabel": "Rodapé",
-  "footerName": "Habilidades de IA 2027 · laboratório do INEMA",
+  "footerName": "Habilidades de IA 2027 · laboratório do ARCKHÉ AI",
   "themeLight": "Tema claro",
   "themeDark": "Tema escuro"
 }

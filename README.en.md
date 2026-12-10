@@ -1,10 +1,10 @@
 # AI Skills 2027
 
-[![AI Skills 2027: practice and prove the results](guia/assets/banner-en.jpg)](https://inematds.github.io/habilidades-ia-2027/guia/en/)
+[![AI Skills 2027: practice and prove the results](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-🎬 Video: [in the guide](https://inematds.github.io/habilidades-ia-2027/guia/en/#video) (in Portuguese; the YouTube version will be added once it is published)
+🎬 Video: [in the guide](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/en/#video) (in Portuguese; the YouTube version will be added once it is published)
 
 ## What it is
 
@@ -18,7 +18,7 @@ In 2027, as AI models take on more steps in a task, writing the prompt is just t
 
 ## 📖 User guide
 
-Full guide (landing page + step by step, nothing technical): **https://inematds.github.io/habilidades-ia-2027/guia/en/**
+Full guide (landing page + step by step, nothing technical): **https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/en/**
 
 Choose a task that often needs rework, identify the skill you need to practice, and try out a process others can verify. The guide includes ten exercises, three simulated scenarios, and a calculator that accounts for review time. The kit’s Markdown and CSV files use fictional examples in Portuguese.
 
@@ -43,7 +43,7 @@ There is nothing to install to use the lab: the guide is a static page and progr
 | `guia/index.html`, `guia/en/`, `guia/es/` | published pages (generated; do not edit by hand) |
 | `guia/assets/` | banners per language, hero photo and profile photos |
 | `guia/videos/` | 16:9 and 9:16 project videos, with posters |
-| `conteudo/pagina.html` | guide template (CSS, INEMA v2 skeleton and JavaScript) |
+| `conteudo/pagina.html` | guide template (CSS, ARCKHÉ AI v2 skeleton and JavaScript) |
 | `conteudo/pt.json`, `en.json`, `es.json` | all guide text, with the same keys in the three languages |
 | `gerar.py` | merges template and text and writes the three pages |
 | `kit/piloto.md` | pilot worksheet (brief and results table, in Portuguese) |
@@ -62,7 +62,7 @@ python3 gerar.py
 
 ## The process, start to finish
 
-1. 🧠 Open the [guide](https://inematds.github.io/habilidades-ia-2027/guia/en/) in your browser. Mark the skills you can already demonstrate and choose the first exercise you haven’t completed. Your browser saves your progress.
+1. 🧠 Open the [guide](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/en/) in your browser. Mark the skills you can already demonstrate and choose the first exercise you haven’t completed. Your browser saves your progress.
 2. 🧠 Open the [pilot template](kit/piloto.md) (in Portuguese). Choose a recurring task and write the brief.
 3. 🧠 Run through the [three test cases](kit/casos.csv). Compare the actual results with the expected results and time the review.
 4. 🧠 Follow the [playbook](PLAYBOOK.md) (in Portuguese) and show the before-and-after results to the people who use the deliverable.
