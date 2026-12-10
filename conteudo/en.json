@@ -1,113 +1,470 @@
 {
-  "title": "AI Skills 2027",
-  "hero": "You already use AI. Can you show what it delivers?",
-  "lead": "Find out which skills you still need and turn a delayed task into a process you can test, approve, and show to others.",
-  "start": "See what I can already do",
-  "caseLink": "See a full example",
-  "summaryTitle": "From first draft to proof of value",
-  "summary": "AI Skills 2027 is a free, hands-on lab for anyone who has tried an AI chat tool and wants to put it to work. You'll practice with a common task: preparing a proposal after a meeting. You'll follow the proposal through review and track how long the work takes. To get started, just open this page in a browser.",
-  "videoTitle": "Project video",
-  "videoPending": "The video will follow the proposal from the initial request through approval.",
+  "pageTitle": "AI Skills 2027 — Practice AI at work and prove the results",
+  "metaDesc": "In this free INEMA lab, find out which AI skills you still need and turn a task that often runs late into a process you can test, approve, and show others.",
+  "ogTitle": "AI Skills 2027 — You already use AI. Now prove what it delivers.",
+  "shortName": "AI Skills 2027",
+  "menuLabel": "Sections",
+  "langLabel": "Language",
+  "menu": [
+    [
+      "habilidades",
+      "10 skills"
+    ],
+    [
+      "caso",
+      "The case study"
+    ],
+    [
+      "importantes",
+      "Key questions"
+    ],
+    [
+      "comecar",
+      "Get started"
+    ],
+    [
+      "video",
+      "Videos"
+    ]
+  ],
+  "brandName": "AI Skills",
+  "brandSub": "2027 · Free practice lab",
+  "beats": [
+    "You already use AI at work.",
+    "Now prove the results.",
+    "Practice here and show."
+  ],
+  "lead": "Writing the prompt is just the start. Take a task that keeps running late, like writing a proposal after a meeting, and turn it into a process someone else can check. Measure the time and include a review.",
+  "bannerAlt": "AI Skills 2027 — Practice and prove the results",
+  "ctaMain": "Copy the prompt and get started",
+  "ctaVideo": "Watch the videos",
+  "facts": [
+    "Free. Open it in your browser with no installation.",
+    "Your progress is saved in your browser.",
+    "A ready-to-use example with one proposal, three scenarios, and three test cases."
+  ],
+  "heroAlt": "A yellow sign with a check mark on top of a stack of papers with dividers",
+  "resumoKicker": "In one sentence",
+  "resumoStrong": "You want to know whether AI really helps you at work.",
+  "resumoText": "AI Skills 2027 is a free lab for anyone who has tried an AI chat tool and wants to use the results at work. You practice by preparing a proposal after a meeting. The exercise takes you through the review and shows you how to measure the time. Open this page in your browser to get started. The lab includes the following.",
+  "resumoItems": [
+    [
+      "the ten skills",
+      "what to practice, what evidence to keep, and a way to track your progress"
+    ],
+    [
+      "the proposal case study",
+      "three simulated scenarios and a calculator that includes review time"
+    ],
+    [
+      "the kit",
+      "a pilot worksheet and three test cases you can apply to your own task"
+    ]
+  ],
+  "resumoWhy": "In 2027, as AI models take on more steps in a task, writing the prompt is just the start. Checking results, limiting what AI can do, and measuring the work become part of your routine.",
+  "quemKicker": "Who it’s for",
+  "quemTitle": "This is for you if…",
+  "usesLabel": "What to use",
+  "quem": [
+    [
+      "usa",
+      "A man checks a printed page next to a laptop with a chat open",
+      "You already use an AI chat tool",
+      "You get a draft, but you can’t tell whether it’s right or how much time it saved.",
+      "the ten skills"
+    ],
+    [
+      "entrega",
+      "A woman leaves a meeting with a proposal folder and checks a sheet of paper",
+      "You’re responsible for work that keeps running late",
+      "For proposals, quotes, and reports, the information is scattered across different places. The backlog grows after each meeting.",
+      "the proposal case study and the pilot worksheet"
+    ],
+    [
+      "mostra",
+      "A manager shows a colleague a before-and-after chart on a tablet",
+      "You need to show what improved",
+      "Your manager or client wants numbers and examples that show whether AI really helped.",
+      "the calculator and the results worksheet"
+    ]
+  ],
+  "gradeAlt": "AI Skills 2027 — A regular habit, a brief, evidence, a workflow, limited access, and a measured result",
+  "passosKicker": "How it works",
+  "passosTitle": "Prove the value of improving a task that runs late in 4 steps",
+  "passosSub": "AI comes in at step three. You handle the rest with simple rules.",
+  "whyLabel": "Why",
+  "passos": [
+    {
+      "t": "Mark what you can already demonstrate",
+      "rows": [
+        [
+          "",
+          "You",
+          "Open the ten skills, read what to do and what evidence to keep, and mark the skills you can already use consistently."
+        ],
+        [
+          "prog",
+          "The page",
+          "Saves your progress in your browser and shows you what to practice next."
+        ]
+      ],
+      "why": "You start with the skills you still need."
+    },
+    {
+      "t": "Choose a task and write the prompt",
+      "rows": [
+        [
+          "",
+          "You",
+          "Time yourself doing the task by hand. Then write the prompt. Say who the work is for, what it should achieve, which data you can use, what makes a good result, and which mistakes cause rework."
+        ]
+      ],
+      "why": "You give someone else criteria they can apply."
+    },
+    {
+      "t": "AI writes the draft, and rules pause the process when data is missing",
+      "rows": [
+        [
+          "ia",
+          "AI",
+          "Drafts the text using only approved data and shows where each piece of information came from."
+        ],
+        [
+          "prog",
+          "The rule",
+          "Checks the price and required fields. If anything is missing, the process stops before drafting."
+        ],
+        [
+          "",
+          "You",
+          "Decide how to handle exceptions, such as a discount outside your pricing policy."
+        ]
+      ],
+      "why": "A rule, AI, or someone on the team handles each step."
+    },
+    {
+      "t": "Measure and show the results",
+      "rows": [
+        [
+          "",
+          "You",
+          "Compare actual and expected results for all three cases, include review time, and show the before-and-after results to whoever uses the work."
+        ]
+      ],
+      "why": "People need to be able to verify the improvement."
+    }
+  ],
+  "skillsKicker": "The 10 skills",
   "mapTitle": "The ten skills",
-  "mapIntro": "Open each skill to see what to do and what evidence to keep. Mark it once you can do it consistently in practice.",
+  "mapIntro": "Open each skill to see what to do and what evidence to keep. Mark it when you can use it consistently.",
   "done": "I can demonstrate this",
-  "next": "Next exercise",
-  "allDone": "You've marked all ten skills. Now compare two real results and show what you've learned.",
+  "next": "What to practice next",
+  "allDone": "You marked all ten skills. Now compare two real results and show what you learned.",
   "count": "of 10 skills demonstrated",
-  "caseTitle": "From a delayed proposal to a process you can test",
-  "caseBody": "A team at a fictional company meets with a client on Monday. The proposal gets held up because the scope, price, and timeline need to be checked in different places. The first experiment focuses on preparing the proposal. The person leading the negotiation still handles the review.",
-  "simTitle": "Practice with three scenarios",
+  "proofLabel": "Evidence",
+  "skills": [
+    [
+      "Build the habit",
+      "Choose a recurring task and use AI for the first pass. Time yourself doing the task by hand before changing the process.",
+      "One manual example and one AI-assisted example, with timings from comparable conditions."
+    ],
+    [
+      "Write a brief",
+      "Say who the work is for, what it should achieve, which data you can use, what makes a good result, and which mistakes cause rework.",
+      "A prompt with criteria someone else can apply."
+    ],
+    [
+      "Require evidence",
+      "Find the source record for each important piece of information. Save examples with expected results so you can repeat the checks when you change an instruction.",
+      "A set of test cases with expected and actual results."
+    ],
+    [
+      "Turn corrections into criteria",
+      "Identify which corrections fix facts and which reflect editorial judgment. Turn a recurring correction into a rule and include an example of a good result.",
+      "A written rule and a second run that applies it."
+    ],
+    [
+      "Find where work gets stuck",
+      "Follow a real task through to delivery. Identify the step where work piles up and the delay that affects the result.",
+      "A specific bottleneck you measured before the pilot."
+    ],
+    [
+      "Break the workflow into decisions",
+      "Describe what starts the task, what goes in, what decisions are made, and what comes out. Assign each step to a rule, AI, or someone on the team.",
+      "A workflow that shows who or what handles each step."
+    ],
+    [
+      "Use rules for predictable steps",
+      "Look up the price in the price list and check required fields with fixed rules. Use AI to draft or interpret text where it helps.",
+      "A predictable step that runs without an AI model."
+    ],
+    [
+      "Limit access",
+      "Give the AI drafting tool access only to approved data and the draft workspace. Keep actions such as sending out of its available tools.",
+      "A permissions list and a test showing that sending is unavailable."
+    ],
+    [
+      "Assign ownership and keep a record",
+      "Record the inputs, the decision, the reviewer, and the version of the procedure. Send exceptions to the person who can decide.",
+      "A case that stopped for a clear reason and a record that shows what happened."
+    ],
+    [
+      "Show the results",
+      "Gather the measured times, the sample you used, and what you observed about quality. Show the before-and-after results to whoever receives the work.",
+      "A results worksheet you’ve shared with someone who can give feedback."
+    ]
+  ],
+  "caseKicker": "The proposal case study",
+  "caseTitle": "Turn a delayed proposal into a process you can test",
+  "caseBody": "A team at a fictional company talks to a client on Monday. The proposal gets held up because the team has to check the scope, price, and timeline in different places. The first experiment covers how the team prepares the proposal. The person in charge of the negotiation still handles the review.",
+  "simTitle": "Try three scenarios",
   "simIntro": "Choose a scenario and see what happens to the proposal. The data is fictional.",
   "scenarios": [
     [
       "Complete data",
       "Draft ready for review",
-      "The records include the scope and timeline. The price list shows the current price. AI can write the draft, and the person in charge checks it against the records before approving it."
+      "The client record contains the scope and timeline. The price list has the current price. AI can write the draft, and the reviewer checks it against the records before approving it."
     ],
     [
       "Missing price",
-      "Wait for missing information",
-      "A rule flags that the service has no current price. The workflow stops before drafting the proposal and tells you what information to request."
+      "Waiting for information",
+      "The rule detects that the service has no current price. The process stops before drafting and shows which information to request."
     ],
     [
-      "Exception to the discount policy",
+      "Discount exception",
       "Human decision",
-      "The requested discount falls outside the pricing policy. The person in charge reviews the exception. The proposal stays pending until they make a decision."
+      "The requested discount falls outside the pricing policy. The person in charge reviews the exception. The proposal stays pending until they decide."
     ]
   ],
-  "briefTitle": "Apply the exercise to your own task",
-  "briefIntro": "Copy the prompt and replace the fields in brackets. Use an anonymized or fictional example if the data is sensitive.",
-  "brief": "Prepare a draft of [entrega] for [público]. The goal is [resultado]. Use only [documentos ou dados liberados]. A good result must meet these requirements: [critérios verificáveis]. Avoid [erros que dão retrabalho]. If any essential information is missing, say what's missing. At the end, show where each key piece of information came from and flag anything that needs human review.",
-  "copy": "Copy template",
-  "copied": "Template copied",
-  "copyError": "Select the template text to copy it.",
-  "measureTitle": "Measure how much time you actually save",
-  "measureIntro": "Compare equivalent tasks. Include the time spent checking the work in the new process. The starting values are examples for the simulation.",
-  "before": "Minutes before the change",
+  "measureKicker": "Measuring time",
+  "measureTitle": "Calculate how much time you actually save",
+  "measureIntro": "Compare equivalent tasks. Include the time you spend checking the work in the new process. The starting values are for practice.",
+  "before": "Minutes before",
   "draft": "Minutes to prepare",
   "review": "Minutes to review",
   "compare": "Difference per task",
   "minutes": "min",
-  "evidence": "Save one routine case, one with missing data, and one with an exception. Record how long the task took before and after, how many cases passed in each run, and who reviewed them. Share the results on one page with someone who uses the output.",
-  "kitTitle": "Kit and playbook",
-  "kitText": "Open the worksheet and copy the template into your text editor. Import the test case file into your spreadsheet. The playbook explains how to set up the pilot and which steps should still require human approval.",
-  "kit": "Open the kit on GitHub",
-  "playbook": "Read the playbook",
-  "theme": "Switch theme",
-  "skills": [
+  "badMinutes": "Enter zero or more for each of the three times.",
+  "evidence": "Keep one standard case, one with missing data, and one with an exception. Record the time before and after, how many cases passed on each run, and who reviewed them. Show the results on one page to whoever uses the work.",
+  "importantKicker": "Key questions",
+  "importantTitle": "Three questions before you trust the improvement",
+  "exampleLabel": "example",
+  "analogyLabel": "An everyday example",
+  "questions": [
+    {
+      "q": "If AI will do more on its own, why practice?",
+      "sub": "Writing the prompt is just the start. As AI models take on more steps in a task, checking results, limiting what AI can do, and measuring the work become part of your routine.",
+      "blocks": [
+        {
+          "h": "What AI handles",
+          "p": [
+            "Drafting and interpreting text where it helps.",
+            "Fixed rules handle price lookups and required-field checks without an AI model."
+          ]
+        },
+        {
+          "h": "What you handle",
+          "p": [
+            "Check each piece of information against its source, decide how to handle exceptions, and approve the work before it goes out.",
+            "The person responsible sends the work. AI has no access to sending tools."
+          ]
+        }
+      ],
+      "analogia": "Think of a fast intern who gets the draft ready. You still sign the proposal, and you only sign what you’ve checked."
+    },
+    {
+      "q": "If the draft is ready in minutes, have I saved time?",
+      "sub": "Sometimes. Human review counts toward the total. A quick draft that needs rework can take longer than your old process.",
+      "blocks": [
+        {
+          "h": "How to calculate it",
+          "example": true,
+          "p": [
+            "Take the time you spent before and subtract preparation time and review time.",
+            "The calculator’s sample values give you 30 − 12 − 6 = 12 minutes saved per task. Enter your own times."
+          ]
+        },
+        {
+          "h": "What evidence to keep",
+          "p": [
+            "One standard case, one with missing data, and one with an exception.",
+            "The time before and after, how many cases passed on each run, and who reviewed them."
+          ]
+        }
+      ],
+      "analogia": "Think of a washing machine that works fast and leaves everything wrinkled. If you spend twice as long ironing, you’ve lost the time you saved."
+    },
+    {
+      "q": "Can I use real client data?",
+      "sub": "Only use an AI chat tool approved for the data you need. If the data is sensitive, practice with anonymized or fictional examples.",
+      "blocks": [
+        {
+          "h": "What you can use",
+          "p": [
+            "Only the documents and data approved for that task.",
+            "Use client codes in your test cases to protect client names."
+          ]
+        },
+        {
+          "h": "What to keep out",
+          "p": [
+            "Keep credentials for sending and publishing out of the draft workspace.",
+            "Keep only the identifiers and data needed for review in the activity log."
+          ]
+        }
+      ],
+      "analogia": "Think of the folder you leave for a colleague who covers your work while you’re on vacation. Give them what they need for the job and keep your bank password private."
+    }
+  ],
+  "needKicker": "Before you start",
+  "needTitle": "What you need and what to expect from the lab",
+  "needHead": "What you need",
+  "notHead": "What the lab leaves to you",
+  "need": [
     [
-      "Build the habit",
-      "Choose a recurring task and use AI for the first pass. Time how long it takes to complete the task manually before changing the process.",
-      "One manual example and one AI-assisted example, with comparable timings and conditions."
+      "A browser.",
+      "Open the skills, scenarios, and calculator in your browser. It saves your progress on this computer."
     ],
     [
-      "Write a brief",
-      "Explain who the output is for, what it should achieve, which data can be used, what good work looks like, and what mistakes create rework.",
-      "A prompt with criteria someone else can apply."
+      "A recurring task.",
+      "Pick something you already do by hand and can time, such as a proposal, quote, or report."
     ],
     [
-      "Ask for evidence",
-      "For each important piece of information, find the record it came from. Save examples with expected results so you can run the checks again whenever you change an instruction.",
-      "A set of test cases with expected and actual results."
+      "An AI chat tool approved for your data.",
+      "Use a tool your company has approved. If the data is sensitive, use anonymized or fictional examples."
     ],
     [
-      "Turn corrections into criteria",
-      "Distinguish factual errors from editorial judgments. Turn a recurring correction into a rule and include an example of what good work looks like.",
-      "A written rule and a second run that applies it."
-    ],
-    [
-      "Find where work gets stuck",
-      "Follow a real task through to completion. Identify where work piles up and which delay affects the outcome.",
-      "A clearly identified bottleneck and a measurement taken before the pilot."
-    ],
-    [
-      "Break the workflow into decisions",
-      "Describe what triggers the task, what goes into it, each decision along the way, and what comes out. Assign each step to a rule, the AI, or someone on the team.",
-      "A workflow that shows who or what handles each step."
-    ],
-    [
-      "Use rules for predictable steps",
-      "Look up the price in the price list and use fixed rules to check required fields. Use AI to draft or interpret text where it makes a difference.",
-      "A predictable step that works without an AI model."
-    ],
-    [
-      "Limit access",
-      "Give the drafting tool access only to approved data and the space where drafts are stored. Keep external actions such as sending out of its available tools.",
-      "A list of permissions and a test showing that sending is unavailable."
-    ],
-    [
-      "Assign an owner and keep a record",
-      "Record the input, the decision, who reviewed it, and which version of the procedure was used. Route exceptions to the person with authority to decide.",
-      "A case that was stopped for a clear reason, with a record that lets you reconstruct what happened."
-    ],
-    [
-      "Show the results",
-      "Pull together the measured time, the sample you used, and the quality you observed. Show the before-and-after comparison to someone who receives the output.",
-      "An evidence summary shared with someone who can give feedback."
+      "A reviewer.",
+      "Choose someone who can approve the work and decide how to handle exceptions."
     ]
   ],
-  "why": "In 2027, as models take on more steps in a task, writing the request is just the beginning. Checking results, limiting actions, and measuring the work become part of the routine.",
-  "pilotFile": "Open the pilot worksheet",
-  "testFile": "Download the test cases",
-  "badMinutes": "Enter a value of zero or more for each of the three times."
+  "notPromise": [
+    [
+      "Run and review the work.",
+      "The lab teaches you to set up and check the process. A person still reviews the work."
+    ],
+    [
+      "Time the task.",
+      "The calculator uses the times you measure."
+    ],
+    [
+      "Bring your own data.",
+      "The case study, scenarios, and test cases are fictional and written in Portuguese."
+    ],
+    [
+      "Send the finished work.",
+      "Your team handles sending proposals and messages."
+    ]
+  ],
+  "startKicker": "Get started",
+  "startTitle": "Use this prompt on your next task",
+  "startSteps": [
+    "Choose a recurring task and time yourself doing it by hand as you do today.",
+    "Copy the prompt, replace the text in brackets, and paste it into the AI chat tool approved for the task.",
+    "Compare the draft with what you expected, record the review time, and show the before-and-after results to whoever uses the work."
+  ],
+  "briefNote": "Replace the text in brackets. If the data is sensitive, use a fictional example.",
+  "copy": "Copy the prompt",
+  "copied": "Copied",
+  "copyNotice": "Prompt copied.",
+  "copyError": "Select and copy the text",
+  "brief": "Draft a [deliverable] for [audience]. The goal is [outcome]. Use only [approved documents or data]. A good result must meet [criteria someone can verify]. Avoid [mistakes that cause rework]. If essential information is missing, say what you need. At the end, show where each important piece of information came from and what needs human review.",
+  "readmeAnchor": "technical-installation",
+  "cards": [
+    [
+      "Want to try it without installing anything?",
+      "Mark the skills you can already demonstrate and try the three scenarios right on this page.",
+      [
+        [
+          "See the ten skills",
+          "habilidades"
+        ]
+      ]
+    ],
+    [
+      "Where can you download the kit?",
+      "Find the pilot worksheet and test cases at github.com/inematds/habilidades-ia-2027.",
+      [
+        [
+          "Open the pilot worksheet (in Portuguese)",
+          "piloto"
+        ],
+        [
+          "Download the test cases (in Portuguese)",
+          "casos"
+        ],
+        [
+          "Open the repository",
+          "repo"
+        ]
+      ]
+    ],
+    [
+      "Want to work with the source files?",
+      "The README shows you how to edit and rebuild this guide. Follow the playbook to set up the pilot from scratch.",
+      [
+        [
+          "README",
+          "readme"
+        ],
+        [
+          "Build from scratch with the playbook (in Portuguese)",
+          "playbook"
+        ]
+      ]
+    ]
+  ],
+  "videoKicker": "Videos",
+  "videoHeading": "Prefer to watch? See the lab in action",
+  "videoTitle": "AI Skills 2027 video",
+  "videoPending": "The videos are in Portuguese. The YouTube version will appear here when it’s published.",
+  "faqKicker": "Questions",
+  "faqTitle": "Questions before you start",
+  "faq": [
+    [
+      "Do I need to write code?",
+      "Everything on this page runs in your browser. The kit has two files. Open one in a text editor and the other in a spreadsheet app."
+    ],
+    [
+      "Does it cost anything?",
+      "The lab is free and open to everyone. Your AI chat tool follows the plan you or your company already has."
+    ],
+    [
+      "Where is my progress saved?",
+      "Your progress stays in the browser on this computer. The page sends no data. If you switch browsers or computers, you start with an empty list."
+    ],
+    [
+      "Can I use it for tasks other than proposals?",
+      "Yes. The proposal is an example. Fill in the prompt for your own task, such as a report, a quote, or a reply to a client."
+    ],
+    [
+      "Which AI tool should I use?",
+      "Use one approved for the data you need. The prompt works in any AI chat tool."
+    ],
+    [
+      "What if the results get worse after a change?",
+      "Go back to the previous version of the prompt and fix one rule at a time. Rerun all three cases after each change to see what it affected."
+    ]
+  ],
+  "closeQuestion": "Which task could you show you’ve improved with numbers?",
+  "closeBefore": "The AI Skills 2027 lab is free at",
+  "closeAfter": ", right in your browser.",
+  "closeLinks": [
+    [
+      "Pilot worksheet (in Portuguese)",
+      "piloto"
+    ],
+    [
+      "Build from scratch with the playbook (in Portuguese)",
+      "playbook"
+    ],
+    [
+      "The kit on GitHub",
+      "repo"
+    ]
+  ],
+  "footerLabel": "Footer",
+  "footerName": "AI Skills 2027 · INEMA lab",
+  "themeLight": "Light theme",
+  "themeDark": "Dark theme"
 }

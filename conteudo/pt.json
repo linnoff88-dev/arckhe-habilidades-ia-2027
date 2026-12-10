@@ -1,59 +1,167 @@
 {
-  "title": "Habilidades de IA 2027",
-  "hero": "Você já usa IA. Consegue provar o que ela entrega?",
-  "lead": "Descubra quais habilidades faltam e transforme uma tarefa atrasada em um processo que você consegue testar, aprovar e mostrar.",
-  "start": "Ver o que já consigo fazer",
-  "caseLink": "Ver um caso completo",
-  "summaryTitle": "Do primeiro rascunho à prova de valor",
-  "summary": "Habilidades de IA 2027 é um laboratório gratuito para quem já abriu um chat de IA e quer levar o resultado para o trabalho. Você vai praticar em uma tarefa comum: preparar uma proposta depois de uma reunião. O exercício acompanha a proposta até a revisão e a medição do tempo. Para começar, basta abrir esta página em um navegador.",
-  "videoTitle": "Vídeo do projeto",
-  "videoPending": "O vídeo vai acompanhar a proposta do primeiro pedido até a aprovação.",
+  "pageTitle": "Habilidades de IA 2027 — pratique IA no trabalho e prove o resultado",
+  "metaDesc": "Laboratório grátis do INEMA: descubra quais habilidades de IA faltam e transforme uma tarefa atrasada em um processo que você consegue testar, aprovar e mostrar.",
+  "ogTitle": "Habilidades de IA 2027 — você já usa IA; falta provar o que ela entrega",
+  "shortName": "Habilidades de IA 2027",
+  "menuLabel": "Seções",
+  "langLabel": "Idioma",
+  "menu": [
+    [
+      "habilidades",
+      "10 habilidades"
+    ],
+    [
+      "caso",
+      "O caso"
+    ],
+    [
+      "importantes",
+      "Questões"
+    ],
+    [
+      "comecar",
+      "Na prática"
+    ],
+    [
+      "video",
+      "Vídeos"
+    ]
+  ],
+  "brandName": "Habilidades de IA",
+  "brandSub": "2027 · laboratório grátis de prática",
+  "beats": [
+    "Você já usa IA no trabalho.",
+    "Falta provar o resultado.",
+    "Aqui você treina e prova."
+  ],
+  "lead": "Escrever o pedido é só o começo. Aqui você leva uma tarefa que vive atrasando, como a proposta depois da reunião, até um processo que outra pessoa consegue conferir, com o tempo medido e a revisão incluída.",
+  "bannerAlt": "Habilidades de IA 2027: pratique e prove o resultado",
+  "ctaMain": "Copiar o pedido e começar",
+  "ctaVideo": "Ver os vídeos",
+  "facts": [
+    "Grátis. Abre no navegador, sem instalar nada.",
+    "O seu progresso fica salvo no seu próprio navegador.",
+    "Exemplo pronto: uma proposta, três situações e três casos de teste."
+  ],
+  "heroAlt": "Placa amarela com sinal de conferido sobre uma pilha de folhas com divisórias",
+  "resumoKicker": "Em uma frase",
+  "resumoStrong": "Você quer saber se a IA ajuda de verdade no seu trabalho.",
+  "resumoText": "Habilidades de IA 2027 é um laboratório gratuito para quem já abriu um chat de IA e quer levar o resultado para o trabalho. Você vai praticar em uma tarefa comum: preparar uma proposta depois de uma reunião. O exercício acompanha a proposta até a revisão e a medição do tempo. Para começar, basta abrir esta página em um navegador. Ele traz:",
+  "resumoItems": [
+    [
+      "as dez habilidades",
+      "o que praticar e qual evidência guardar, com o seu progresso salvo"
+    ],
+    [
+      "o caso da proposta",
+      "três situações simuladas e uma calculadora que inclui o tempo de revisão"
+    ],
+    [
+      "o kit",
+      "uma ficha de piloto e três casos de teste para levar à sua tarefa"
+    ]
+  ],
+  "resumoWhy": "Em 2027, à medida que os modelos assumem mais etapas de uma tarefa, escrever o pedido é só o início. Conferir resultados, limitar ações e medir o trabalho se tornam parte da rotina.",
+  "quemKicker": "Para quem",
+  "quemTitle": "É para você se…",
+  "usesLabel": "Usa:",
+  "quem": [
+    [
+      "usa",
+      "Homem confere uma folha impressa ao lado do notebook com um chat aberto",
+      "Você já usa um chat de IA",
+      "O rascunho sai, mas você não sabe dizer se ficou certo nem quanto tempo economizou.",
+      "as dez habilidades"
+    ],
+    [
+      "entrega",
+      "Mulher sai da reunião com a pasta da proposta e confere um papel",
+      "Você cuida de uma entrega que atrasa",
+      "Proposta, orçamento, relatório: a informação fica em lugares diferentes e a fila cresce depois de cada reunião.",
+      "o caso da proposta e a ficha de piloto"
+    ],
+    [
+      "mostra",
+      "Gestora mostra a um colega um gráfico de antes e depois no tablet",
+      "Você precisa mostrar o ganho",
+      "Chefe ou cliente querem saber se a IA ajudou de verdade, com números e exemplos.",
+      "a calculadora e a ficha de resultado"
+    ]
+  ],
+  "gradeAlt": "Habilidades de IA 2027: o hábito, o briefing, as evidências, o fluxo, o acesso limitado e o resultado medido",
+  "passosKicker": "Como funciona",
+  "passosTitle": "Da tarefa atrasada à prova de valor, em 4 passos",
+  "passosSub": "A IA entra só no terceiro passo. O resto é você, com regras simples.",
+  "whyLabel": "Por quê",
+  "passos": [
+    {
+      "t": "Você marca o que já consegue demonstrar",
+      "rows": [
+        [
+          "",
+          "Você",
+          "Abre as dez habilidades, lê o que fazer e qual evidência guardar, e marca as que já repete na prática."
+        ],
+        [
+          "prog",
+          "A página",
+          "Salva o progresso no seu navegador e aponta a próxima prática."
+        ]
+      ],
+      "why": "Você começa pelo que falta, não do zero."
+    },
+    {
+      "t": "Você escolhe uma tarefa e escreve o pedido",
+      "rows": [
+        [
+          "",
+          "Você",
+          "Cronometra a tarefa feita à mão. Depois preenche o pedido: para quem é, o objetivo, os dados liberados, o que é bom e o que dá retrabalho."
+        ]
+      ],
+      "why": "Um pedido com critérios que outra pessoa consegue aplicar."
+    },
+    {
+      "t": "A IA redige e as regras param o que falta",
+      "rows": [
+        [
+          "ia",
+          "A IA",
+          "Redige o rascunho só com os dados liberados e mostra de onde veio cada dado."
+        ],
+        [
+          "prog",
+          "A regra",
+          "Confere preço e campos obrigatórios. Se faltar um dado, o fluxo para antes de escrever."
+        ],
+        [
+          "",
+          "Você",
+          "Decide as exceções, como um desconto fora da regra comercial."
+        ]
+      ],
+      "why": "Cada etapa tem um responsável: uma regra, a IA ou alguém da equipe."
+    },
+    {
+      "t": "Você mede e mostra o resultado",
+      "rows": [
+        [
+          "",
+          "Você",
+          "Compara o observado com o esperado nos três casos, soma o tempo de revisão e leva o antes e depois a quem usa a entrega."
+        ]
+      ],
+      "why": "Ganho que ninguém confere não convence."
+    }
+  ],
+  "skillsKicker": "As 10 habilidades",
   "mapTitle": "As dez habilidades",
   "mapIntro": "Abra cada habilidade para ver o que fazer e qual evidência guardar. Marque quando você já consegue repetir na prática.",
   "done": "Já consigo demonstrar",
   "next": "Próxima prática",
   "allDone": "Você marcou as dez habilidades. Agora compare dois resultados reais e mostre o que aprendeu.",
   "count": "de 10 habilidades demonstradas",
-  "caseTitle": "Uma proposta atrasada vira um processo testável",
-  "caseBody": "A equipe de uma empresa fictícia conversa com o cliente na segunda. A proposta fica esperando porque escopo, preço e prazo precisam ser conferidos em lugares diferentes. O primeiro experimento acompanha a preparação da proposta. A revisão continua com a pessoa responsável pela negociação.",
-  "simTitle": "Ensaie três situações",
-  "simIntro": "Escolha uma situação e acompanhe o caminho da proposta. Os dados são fictícios.",
-  "scenarios": [
-    [
-      "Dados completos",
-      "Rascunho para revisão",
-      "O cadastro tem escopo e prazo. A tabela comercial traz o preço vigente. A IA pode redigir o texto e a responsável compara o rascunho com os registros antes de aprovar."
-    ],
-    [
-      "Preço ausente",
-      "Aguardar informação",
-      "A regra detecta que o serviço está sem preço vigente. O fluxo para antes de escrever a proposta e indica o dado a pedir."
-    ],
-    [
-      "Desconto excepcional",
-      "Decisão humana",
-      "O desconto solicitado fica fora da regra comercial. A responsável avalia a exceção. Enquanto a decisão estiver em aberto, a proposta segue pendente."
-    ]
-  ],
-  "briefTitle": "Leve o exercício para a sua tarefa",
-  "briefIntro": "Copie o pedido e substitua os campos entre colchetes. Use um exemplo anonimizado ou fictício se os dados forem sensíveis.",
-  "brief": "Prepare um rascunho de [entrega] para [público]. O objetivo é [resultado]. Use somente [documentos ou dados liberados]. Um bom resultado precisa [critérios verificáveis]. Evite [erros que dão retrabalho]. Se faltar um dado indispensável, indique a lacuna. No fim, mostre de onde veio cada dado importante e quais pontos pedem revisão humana.",
-  "copy": "Copiar modelo",
-  "copied": "Modelo copiado",
-  "copyError": "Selecione o texto do modelo para copiar.",
-  "measureTitle": "Conte o tempo que realmente sobra",
-  "measureIntro": "Compare tarefas equivalentes. Inclua o tempo de conferência no novo processo. Os valores iniciais servem só para simular.",
-  "before": "Minutos antes",
-  "draft": "Minutos para preparar",
-  "review": "Minutos para revisar",
-  "compare": "Diferença por tarefa",
-  "minutes": "min",
-  "evidence": "Guarde um caso normal, um com dado faltando e um com exceção. Registre o tempo antes e depois, quantos passaram em cada tentativa e quem revisou. Em uma página, mostre o resultado a quem usa a entrega.",
-  "kitTitle": "Kit e playbook",
-  "kitText": "Abra a ficha para copiar o modelo no seu editor de texto. Importe o arquivo de casos na sua planilha. O playbook explica como montar o piloto e onde manter a aprovação humana.",
-  "kit": "Abrir kit no GitHub",
-  "playbook": "Ler o playbook",
-  "theme": "Alternar tema",
+  "proofLabel": "Evidência:",
   "skills": [
     [
       "Crie o hábito",
@@ -106,8 +214,257 @@
       "Uma ficha de evidência apresentada a uma pessoa que pode dar retorno."
     ]
   ],
-  "why": "Em 2027, à medida que os modelos assumem mais etapas de uma tarefa, escrever o pedido é só o início. Conferir resultados, limitar ações e medir o trabalho se tornam parte da rotina.",
-  "pilotFile": "Abrir ficha de piloto",
-  "testFile": "Baixar casos de teste",
-  "badMinutes": "Preencha os três tempos com valores de zero para cima."
+  "caseKicker": "O caso da proposta",
+  "caseTitle": "Uma proposta atrasada vira um processo testável",
+  "caseBody": "A equipe de uma empresa fictícia conversa com o cliente na segunda. A proposta fica esperando porque escopo, preço e prazo precisam ser conferidos em lugares diferentes. O primeiro experimento acompanha a preparação da proposta. A revisão continua com a pessoa responsável pela negociação.",
+  "simTitle": "Ensaie três situações",
+  "simIntro": "Escolha uma situação e acompanhe o caminho da proposta. Os dados são fictícios.",
+  "scenarios": [
+    [
+      "Dados completos",
+      "Rascunho para revisão",
+      "O cadastro tem escopo e prazo. A tabela comercial traz o preço vigente. A IA pode redigir o texto e a responsável compara o rascunho com os registros antes de aprovar."
+    ],
+    [
+      "Preço ausente",
+      "Aguardar informação",
+      "A regra detecta que o serviço está sem preço vigente. O fluxo para antes de escrever a proposta e indica o dado a pedir."
+    ],
+    [
+      "Desconto excepcional",
+      "Decisão humana",
+      "O desconto solicitado fica fora da regra comercial. A responsável avalia a exceção. Enquanto a decisão estiver em aberto, a proposta segue pendente."
+    ]
+  ],
+  "measureKicker": "O tempo medido",
+  "measureTitle": "Conte o tempo que realmente sobra",
+  "measureIntro": "Compare tarefas equivalentes. Inclua o tempo de conferência no novo processo. Os valores iniciais servem só para simular.",
+  "before": "Minutos antes",
+  "draft": "Minutos para preparar",
+  "review": "Minutos para revisar",
+  "compare": "Diferença por tarefa",
+  "minutes": "min",
+  "badMinutes": "Preencha os três tempos com valores de zero para cima.",
+  "evidence": "Guarde um caso normal, um com dado faltando e um com exceção. Registre o tempo antes e depois, quantos passaram em cada tentativa e quem revisou. Em uma página, mostre o resultado a quem usa a entrega.",
+  "importantKicker": "Questões importantes",
+  "importantTitle": "Três perguntas antes de confiar no ganho",
+  "exampleLabel": "exemplo",
+  "analogyLabel": "Como no dia a dia:",
+  "questions": [
+    {
+      "q": "Se a IA vai fazer mais sozinha, para que treinar?",
+      "sub": "Porque escrever o pedido é só o início. À medida que os modelos assumem mais etapas de uma tarefa, conferir resultados, limitar ações e medir o trabalho viram parte da rotina.",
+      "blocks": [
+        {
+          "h": "O que passa para a IA",
+          "p": [
+            "Redigir o rascunho e interpretar texto, quando isso faz diferença.",
+            "Consultar preço e conferir campos obrigatórios fica com regras fixas, sem modelo de IA."
+          ]
+        },
+        {
+          "h": "O que fica com você",
+          "p": [
+            "Conferir cada dado com o registro de onde ele saiu, decidir as exceções e aprovar antes da entrega.",
+            "O envio fica fora das ferramentas da IA: quem entrega é a pessoa responsável."
+          ]
+        }
+      ],
+      "analogia": "um estagiário muito rápido. Ele adianta o rascunho, mas quem assina a proposta continua sendo você, e você só assina o que conferiu."
+    },
+    {
+      "q": "Se o rascunho sai em minutos, eu já ganhei tempo?",
+      "sub": "Nem sempre. A revisão humana faz parte do tempo total. Um rascunho rápido com retrabalho pode custar mais tempo do que o processo anterior.",
+      "blocks": [
+        {
+          "h": "A conta certa",
+          "example": true,
+          "p": [
+            "Tempo antes, menos o tempo para preparar, menos o tempo para revisar.",
+            "Com os valores de simulação da calculadora: 30 − 12 − 6 = 12 minutos por tarefa. Troque pelos seus tempos."
+          ]
+        },
+        {
+          "h": "O que guardar como prova",
+          "p": [
+            "Um caso normal, um com dado faltando e um com exceção.",
+            "O tempo antes e depois, quantos passaram em cada tentativa e quem revisou."
+          ]
+        }
+      ],
+      "analogia": "uma máquina que lava a roupa rápido, mas amassa tudo. Se você passa o dobro do tempo passando, o ganho sumiu."
+    },
+    {
+      "q": "Posso usar os dados reais dos meus clientes?",
+      "sub": "Só num chat de IA autorizado para os dados da tarefa. Se os dados forem sensíveis, ensaie com exemplos anonimizados ou fictícios.",
+      "blocks": [
+        {
+          "h": "O que entra",
+          "p": [
+            "Só os documentos e dados liberados para aquela entrega.",
+            "Nos casos de teste, códigos no lugar do nome do cliente."
+          ]
+        },
+        {
+          "h": "O que fica de fora",
+          "p": [
+            "Credenciais de envio e de publicação, longe do espaço de rascunhos.",
+            "O histórico guarda só os identificadores e dados necessários à revisão."
+          ]
+        }
+      ],
+      "analogia": "a pasta que você deixa para o colega que cobre as suas férias: só o necessário para o trabalho, nunca a senha do banco."
+    }
+  ],
+  "needKicker": "Antes de começar",
+  "needTitle": "O que você precisa ter, e o que o laboratório não promete",
+  "needHead": "Você precisa de",
+  "notHead": "O laboratório não promete",
+  "need": [
+    [
+      "Um navegador.",
+      "Para as habilidades, as situações e a calculadora. O progresso fica salvo nele, neste computador."
+    ],
+    [
+      "Uma tarefa que se repete.",
+      "Proposta, orçamento, relatório: algo que você já faz à mão e consegue cronometrar."
+    ],
+    [
+      "Um chat de IA liberado para esses dados.",
+      "O que a sua empresa autorizar. Com dados sensíveis, use exemplos anonimizados ou fictícios."
+    ],
+    [
+      "Alguém que revisa.",
+      "A pessoa que aprova a entrega e decide as exceções."
+    ]
+  ],
+  "notPromise": [
+    [
+      "Fazer o trabalho sozinho.",
+      "Ele ensina a montar e a conferir o processo. A revisão continua com uma pessoa."
+    ],
+    [
+      "Medir por você.",
+      "A calculadora faz a conta; os tempos são os que você cronometrar."
+    ],
+    [
+      "Trazer os seus dados.",
+      "O caso, as situações e os casos de teste são fictícios, em português."
+    ],
+    [
+      "Enviar nada.",
+      "Nenhuma parte do kit envia proposta ou mensagem. O envio fica com a equipe."
+    ]
+  ],
+  "startKicker": "Na prática",
+  "startTitle": "Para começar, use este pedido na sua próxima tarefa",
+  "startSteps": [
+    "Escolha uma tarefa que se repete e cronometre como ela é feita hoje, à mão.",
+    "Copie o pedido, troque o que está entre colchetes e cole no chat de IA liberado para a tarefa.",
+    "Compare o rascunho com o que você esperava, anote o tempo de revisão e leve o antes e depois a quem usa a entrega."
+  ],
+  "briefNote": "Troque os campos entre colchetes. Com dados sensíveis, use um exemplo fictício.",
+  "copy": "Copiar o pedido",
+  "copied": "Copiado",
+  "copyNotice": "Pedido copiado.",
+  "copyError": "Selecione o texto e copie",
+  "brief": "Prepare um rascunho de [entrega] para [público]. O objetivo é [resultado]. Use somente [documentos ou dados liberados]. Um bom resultado precisa [critérios verificáveis]. Evite [erros que dão retrabalho]. Se faltar um dado indispensável, indique a lacuna. No fim, mostre de onde veio cada dado importante e quais pontos pedem revisão humana.",
+  "readmeAnchor": "instala%C3%A7%C3%A3o-t%C3%A9cnica",
+  "cards": [
+    [
+      "Quer só entender, sem instalar?",
+      "Não há nada para instalar. Marque as habilidades que você já demonstra e ensaie as três situações nesta página.",
+      [
+        [
+          "Ver as dez habilidades",
+          "habilidades"
+        ]
+      ]
+    ],
+    [
+      "Onde baixar?",
+      "A ficha de piloto e os casos de teste estão no repositório github.com/inematds/habilidades-ia-2027.",
+      [
+        [
+          "Abrir a ficha de piloto",
+          "piloto"
+        ],
+        [
+          "Baixar os casos de teste",
+          "casos"
+        ],
+        [
+          "Abrir o repositório",
+          "repo"
+        ]
+      ]
+    ],
+    [
+      "É técnico?",
+      "Como editar e gerar de novo este guia está no README. Para montar o piloto do zero, siga o playbook.",
+      [
+        [
+          "README",
+          "readme"
+        ],
+        [
+          "Construir do zero (playbook)",
+          "playbook"
+        ]
+      ]
+    ]
+  ],
+  "videoKicker": "Vídeos",
+  "videoHeading": "Prefere assistir? O laboratório em vídeo",
+  "videoTitle": "Vídeo do Habilidades de IA 2027",
+  "videoPending": "A versão no YouTube entra aqui quando for publicada.",
+  "faqKicker": "Perguntas",
+  "faqTitle": "Perguntas antes de começar",
+  "faq": [
+    [
+      "Preciso programar?",
+      "Não. Tudo funciona nesta página, no navegador. O kit são dois arquivos: um para abrir no editor de texto e outro na planilha."
+    ],
+    [
+      "Custa alguma coisa?",
+      "O laboratório é grátis e aberto. O chat de IA que você usar segue o plano que você ou a sua empresa já têm."
+    ],
+    [
+      "Onde fica o meu progresso?",
+      "No próprio navegador, neste computador. Nada é enviado. Em outro navegador ou computador, a lista começa vazia."
+    ],
+    [
+      "Serve para outra tarefa além de proposta?",
+      "Sim. A proposta é o exemplo. Troque os campos do pedido pela sua entrega: relatório, orçamento, resposta a cliente."
+    ],
+    [
+      "Qual IA devo usar?",
+      "A que estiver autorizada para os dados da tarefa. O pedido funciona em qualquer chat de IA."
+    ],
+    [
+      "E se o resultado piorar depois de uma mudança?",
+      "Volte à versão anterior do pedido e corrija uma regra por vez. Por isso vale repetir os três casos a cada mudança."
+    ]
+  ],
+  "closeQuestion": "Qual tarefa sua você conseguiria provar, com números, que ficou melhor?",
+  "closeBefore": "O laboratório Habilidades de IA 2027 é grátis no",
+  "closeAfter": ", direto na internet.",
+  "closeLinks": [
+    [
+      "Ficha de piloto",
+      "piloto"
+    ],
+    [
+      "Construir do zero (playbook)",
+      "playbook"
+    ],
+    [
+      "O kit no GitHub",
+      "repo"
+    ]
+  ],
+  "footerLabel": "Rodapé",
+  "footerName": "Habilidades de IA 2027 · laboratório do INEMA",
+  "themeLight": "Tema claro",
+  "themeDark": "Tema escuro"
 }
