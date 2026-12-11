@@ -1,6 +1,6 @@
 # AI Skills 2027
 
-[![AI Skills 2027: practice and prove the results](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/en/)
+[![AI Skills 2027: practice and prove the results](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/en/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 

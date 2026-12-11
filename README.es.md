@@ -1,6 +1,6 @@
 # Habilidades de IA 2027
 
-[![Habilidades de IA 2027: practica y demuestra el resultado](guia/assets/capa/capa.png)](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/es/)
+[![Habilidades de IA 2027: practica y demuestra el resultado](capa/capa.png)](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/es/)
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
