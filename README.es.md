@@ -4,7 +4,7 @@
 
 **🇧🇷 [Português](README.md) · 🇺🇸 [English](README.en.md) · 🇪🇸 [Español](README.es.md)**
 
-🎬 Video: [en la guía](https://linnoff88-dev.github.io/arckhe-habilidades-ia-2027/guia/es/#video) (en portugués; la versión de YouTube se agregará cuando se publique)
+🎬 Video: [en la guía](https://inematds.github.io/habilidades-ia-2027/guia/es/#video) (en portugués; la versión de YouTube se agregará cuando se publique)
 
 ## Qué es
 
